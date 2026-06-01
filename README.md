@@ -1,6 +1,6 @@
 # Portfolio Analytics Dashboard
 
-A portfolio analytics dashboard for an investment-operations team to explore daily fund performance across five funds — built as a full-day React engineering assessment.
+A portfolio analytics dashboard for an investment-operations team to explore daily fund performance across five funds built as a full-day React engineering assessment.
 
 ---
 
