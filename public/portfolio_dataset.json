@@ -1,0 +1,4767 @@
+{
+  "meta": {
+    "currency_fx_ngn_per_usd": 1550.0,
+    "generated_for": "React full-day assessment",
+    "row_count": 475,
+    "products": [
+      "Money Market Fund",
+      "Eurobond Fund",
+      "Equity Fund",
+      "Balanced Fund",
+      "Dollar Fund"
+    ],
+    "notes": "Contains a small number of intentional data-quality issues (nulls, an out-of-order date) to test defensive rendering."
+  },
+  "records": [
+    {
+      "date": "2025-01-02",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0007,
+      "aum_usd": 15520539.15,
+      "aum_ngn": 24056835682.5,
+      "daily_gl_usd": 10856.78,
+      "units": 15519779.74
+    },
+    {
+      "date": "2025-01-03",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.001,
+      "aum_usd": 15535299.52,
+      "aum_ngn": 24079714256.0,
+      "daily_gl_usd": 4655.93,
+      "units": 15575963.55
+    },
+    {
+      "date": "2025-01-06",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0006,
+      "aum_usd": 15585309.13,
+      "aum_ngn": 24157229151.5,
+      "daily_gl_usd": -6230.39,
+      "units": 15523295.9
+    },
+    {
+      "date": "2025-01-07",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0013,
+      "aum_usd": 15543476.18,
+      "aum_ngn": 24092388079.0,
+      "daily_gl_usd": 10866.31,
+      "units": 15546390.71
+    },
+    {
+      "date": "2025-01-08",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0019,
+      "aum_usd": 15575928.86,
+      "aum_ngn": 24142689733.0,
+      "daily_gl_usd": 9327.83,
+      "units": 15556674.54
+    },
+    {
+      "date": "2025-03-27",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0047,
+      "aum_usd": 16253054.85,
+      "aum_ngn": 25192235017.5,
+      "daily_gl_usd": -12941.62,
+      "units": 16169733.13
+    },
+    {
+      "date": "2025-01-09",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0019,
+      "aum_usd": 15586232.22,
+      "aum_ngn": 24158659941.0,
+      "daily_gl_usd": 0.0,
+      "units": 15562654.45
+    },
+    {
+      "date": "2025-01-10",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0024,
+      "aum_usd": 15600004.82,
+      "aum_ngn": 24180007471.0,
+      "daily_gl_usd": 7781.33,
+      "units": 15611663.49
+    },
+    {
+      "date": "2025-01-13",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0022,
+      "aum_usd": 15646009.15,
+      "aum_ngn": 24251314182.5,
+      "daily_gl_usd": -3122.33,
+      "units": 15611768.31
+    },
+    {
+      "date": "2025-01-14",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0015,
+      "aum_usd": 15635185.97,
+      "aum_ngn": 24234538253.5,
+      "daily_gl_usd": -10928.24,
+      "units": 15587771.34
+    },
+    {
+      "date": "2025-01-15",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0028,
+      "aum_usd": 15631417.1,
+      "aum_ngn": 24228696505.0,
+      "daily_gl_usd": 20264.1,
+      "units": 15596310.57
+    },
+    {
+      "date": "2025-01-16",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0028,
+      "aum_usd": 15639980.23,
+      "aum_ngn": 24241969356.5,
+      "daily_gl_usd": null,
+      "units": 15575597.61
+    },
+    {
+      "date": "2025-01-17",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0038,
+      "aum_usd": 15634784.89,
+      "aum_ngn": 24233916579.5,
+      "daily_gl_usd": 15575.6,
+      "units": 15646644.13
+    },
+    {
+      "date": "2025-01-20",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0038,
+      "aum_usd": 15706101.38,
+      "aum_ngn": 24344457139.0,
+      "daily_gl_usd": 0.0,
+      "units": 15664715.94
+    },
+    {
+      "date": "2025-01-21",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0049,
+      "aum_usd": 15741473.05,
+      "aum_ngn": 24399283227.5,
+      "daily_gl_usd": 17231.19,
+      "units": 15705673.37
+    },
+    {
+      "date": "2025-01-22",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0042,
+      "aum_usd": 15771637.2,
+      "aum_ngn": 24446037660.0,
+      "daily_gl_usd": -10993.97,
+      "units": 15677389.06
+    },
+    {
+      "date": "2025-01-23",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0043,
+      "aum_usd": 15744801.83,
+      "aum_ngn": 24404442836.5,
+      "daily_gl_usd": 1567.74,
+      "units": 15645105.91
+    },
+    {
+      "date": "2025-01-24",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0051,
+      "aum_usd": 15724895.95,
+      "aum_ngn": 24373588722.5,
+      "daily_gl_usd": 12516.08,
+      "units": 15646233.11
+    },
+    {
+      "date": "2025-01-27",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0042,
+      "aum_usd": 15711947.29,
+      "aum_ngn": 24353518299.5,
+      "daily_gl_usd": -14081.61,
+      "units": 15633589.58
+    },
+    {
+      "date": "2025-01-28",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0035,
+      "aum_usd": 15688307.14,
+      "aum_ngn": 24316876067.0,
+      "daily_gl_usd": -10943.51,
+      "units": 15597690.82
+    },
+    {
+      "date": "2025-01-29",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0028,
+      "aum_usd": 15641364.35,
+      "aum_ngn": 24244114742.5,
+      "daily_gl_usd": -10918.38,
+      "units": 15581174.54
+    },
+    {
+      "date": "2025-01-30",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0034,
+      "aum_usd": 15634150.53,
+      "aum_ngn": 24232933321.5,
+      "daily_gl_usd": 9348.7,
+      "units": 15593771.32
+    },
+    {
+      "date": "2025-01-31",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0035,
+      "aum_usd": 15648349.52,
+      "aum_ngn": 24254941756.0,
+      "daily_gl_usd": 1559.38,
+      "units": 15612339.99
+    },
+    {
+      "date": "2025-02-03",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0037,
+      "aum_usd": 15670105.65,
+      "aum_ngn": 24288663757.5,
+      "daily_gl_usd": 3122.47,
+      "units": 15632909.79
+    },
+    {
+      "date": "2025-02-04",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0037,
+      "aum_usd": 15690751.56,
+      "aum_ngn": 24320664918.0,
+      "daily_gl_usd": 0.0,
+      "units": 15682909.67
+    },
+    {
+      "date": "2025-02-05",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0035,
+      "aum_usd": 15737799.85,
+      "aum_ngn": 24393589767.5,
+      "daily_gl_usd": -3136.58,
+      "units": 15711827.87
+    },
+    {
+      "date": "2025-02-06",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0038,
+      "aum_usd": 15771532.82,
+      "aum_ngn": 24445875871.0,
+      "daily_gl_usd": 4713.55,
+      "units": 15742081.46
+    },
+    {
+      "date": "2025-02-07",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0048,
+      "aum_usd": 15817643.45,
+      "aum_ngn": 24517347347.5,
+      "daily_gl_usd": 15742.08,
+      "units": 15730743.45
+    },
+    {
+      "date": "2025-02-10",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0047,
+      "aum_usd": 15804677.94,
+      "aum_ngn": 24497250807.0,
+      "daily_gl_usd": -1573.07,
+      "units": 15724829.69
+    },
+    {
+      "date": "2025-02-11",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0048,
+      "aum_usd": 15800308.88,
+      "aum_ngn": 24490478764.0,
+      "daily_gl_usd": 1572.48,
+      "units": 15712494.57
+    },
+    {
+      "date": "2025-02-12",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0037,
+      "aum_usd": 15770630.8,
+      "aum_ngn": 24444477740.0,
+      "daily_gl_usd": -17283.74,
+      "units": 15783970.4
+    },
+    {
+      "date": "2025-02-13",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0034,
+      "aum_usd": 15837635.9,
+      "aum_ngn": 24548335645.0,
+      "daily_gl_usd": -4735.19,
+      "units": 15759247.52
+    },
+    {
+      "date": "2025-02-14",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0031,
+      "aum_usd": 15808101.19,
+      "aum_ngn": 24502556844.5,
+      "daily_gl_usd": -4727.77,
+      "units": 15709960.49
+    },
+    {
+      "date": "2025-02-17",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0034,
+      "aum_usd": 15763374.36,
+      "aum_ngn": 24433230258.0,
+      "daily_gl_usd": 4712.99,
+      "units": 15693883.35
+    },
+    {
+      "date": "2025-02-18",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0041,
+      "aum_usd": 15758228.27,
+      "aum_ngn": 24425253818.5,
+      "daily_gl_usd": 10985.72,
+      "units": 15705635.26
+    },
+    {
+      "date": "2025-02-19",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0042,
+      "aum_usd": 15771598.93,
+      "aum_ngn": 24445978341.5,
+      "daily_gl_usd": 1570.56,
+      "units": 15733407.74
+    },
+    {
+      "date": "2025-02-20",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0055,
+      "aum_usd": 15819941.48,
+      "aum_ngn": 24520909294.0,
+      "daily_gl_usd": 20453.43,
+      "units": 15717113.24
+    },
+    {
+      "date": "2025-02-21",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0053,
+      "aum_usd": 15800413.94,
+      "aum_ngn": 24490641607.0,
+      "daily_gl_usd": -3143.42,
+      "units": 15765550.03
+    },
+    {
+      "date": "2025-02-24",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0044,
+      "aum_usd": 15834918.45,
+      "aum_ngn": 24544123597.5,
+      "daily_gl_usd": -14189.0,
+      "units": 15814501.05
+    },
+    {
+      "date": "2025-02-25",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0041,
+      "aum_usd": 15879340.51,
+      "aum_ngn": 24612977790.5,
+      "daily_gl_usd": -4744.35,
+      "units": 15827170.82
+    },
+    {
+      "date": "2025-02-26",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0043,
+      "aum_usd": 15895227.65,
+      "aum_ngn": 24637602857.5,
+      "daily_gl_usd": 3165.43,
+      "units": 15874130.99
+    },
+    {
+      "date": "2025-02-27",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0044,
+      "aum_usd": 15943977.16,
+      "aum_ngn": 24713164598.0,
+      "daily_gl_usd": 1587.41,
+      "units": 15922428.28
+    },
+    {
+      "date": "2025-02-28",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0051,
+      "aum_usd": 16003632.66,
+      "aum_ngn": 24805630623.0,
+      "daily_gl_usd": 11145.7,
+      "units": 15909542.18
+    },
+    {
+      "date": "2025-03-03",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0057,
+      "aum_usd": 16000226.57,
+      "aum_ngn": 24800351183.5,
+      "daily_gl_usd": 9545.73,
+      "units": 16024148.71
+    },
+    {
+      "date": "2025-03-04",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0056,
+      "aum_usd": 16113883.94,
+      "aum_ngn": 24976520107.0,
+      "daily_gl_usd": -1602.41,
+      "units": 16029721.35
+    },
+    {
+      "date": "2025-03-05",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0061,
+      "aum_usd": 16127502.65,
+      "aum_ngn": 24997629107.5,
+      "daily_gl_usd": 8014.86,
+      "units": 16040640.89
+    },
+    {
+      "date": "2025-03-06",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0055,
+      "aum_usd": 16128864.42,
+      "aum_ngn": 24999739851.0,
+      "daily_gl_usd": -9624.38,
+      "units": 16006238.61
+    },
+    {
+      "date": "2025-03-07",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0055,
+      "aum_usd": 16094272.92,
+      "aum_ngn": 24946123026.0,
+      "daily_gl_usd": 0.0,
+      "units": 16018090.3
+    },
+    {
+      "date": "2025-03-10",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0042,
+      "aum_usd": 16085366.27,
+      "aum_ngn": 24932317718.5,
+      "daily_gl_usd": -20823.52,
+      "units": 16096781.32
+    },
+    {
+      "date": "2025-03-11",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0028,
+      "aum_usd": 16141852.31,
+      "aum_ngn": 25019871080.5,
+      "daily_gl_usd": -22535.49,
+      "units": 16087630.19
+    },
+    {
+      "date": "2025-03-12",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.003,
+      "aum_usd": 16135893.08,
+      "aum_ngn": 25010634274.0,
+      "daily_gl_usd": 3217.53,
+      "units": 16090313.0
+    },
+    {
+      "date": "2025-03-13",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.003,
+      "aum_usd": 16138583.93,
+      "aum_ngn": 25014805091.5,
+      "daily_gl_usd": 0.0,
+      "units": 16048877.0
+    },
+    {
+      "date": "2025-03-14",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0027,
+      "aum_usd": 16092208.97,
+      "aum_ngn": 24942923903.5,
+      "daily_gl_usd": -4814.66,
+      "units": 16049474.84
+    },
+    {
+      "date": "2025-03-17",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0027,
+      "aum_usd": 16092808.42,
+      "aum_ngn": 24943853051.0,
+      "daily_gl_usd": 0.0,
+      "units": 16043805.41
+    },
+    {
+      "date": "2025-03-18",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0023,
+      "aum_usd": 16080706.16,
+      "aum_ngn": 24925094548.0,
+      "daily_gl_usd": -6417.52,
+      "units": 16064284.28
+    },
+    {
+      "date": "2025-03-19",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0037,
+      "aum_usd": 16123722.13,
+      "aum_ngn": 24991769301.5,
+      "daily_gl_usd": 22490.0,
+      "units": 16051931.81
+    },
+    {
+      "date": "2025-03-20",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0038,
+      "aum_usd": 16112929.16,
+      "aum_ngn": 24975040198.0,
+      "daily_gl_usd": 1605.19,
+      "units": 16096050.18
+    },
+    {
+      "date": "2025-03-21",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0046,
+      "aum_usd": 16170092.01,
+      "aum_ngn": 25063642615.5,
+      "daily_gl_usd": 12876.84,
+      "units": 16166544.48
+    },
+    {
+      "date": "2025-03-24",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0051,
+      "aum_usd": 16248993.86,
+      "aum_ngn": 25185940483.0,
+      "daily_gl_usd": 8083.27,
+      "units": 16153226.89
+    },
+    {
+      "date": "2025-03-25",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0047,
+      "aum_usd": 16229147.05,
+      "aum_ngn": 25155177927.5,
+      "daily_gl_usd": -6461.29,
+      "units": 16125762.92
+    },
+    {
+      "date": "2025-03-26",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0055,
+      "aum_usd": 16214454.61,
+      "aum_ngn": 25132404645.5,
+      "daily_gl_usd": 12900.61,
+      "units": 16177022.84
+    },
+    {
+      "date": "2025-03-28",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0049,
+      "aum_usd": 16248964.82,
+      "aum_ngn": 25185895471.0,
+      "daily_gl_usd": 3233.95,
+      "units": 16175993.66
+    },
+    {
+      "date": "2025-03-31",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.005,
+      "aum_usd": 16256873.63,
+      "aum_ngn": 25198154126.5,
+      "daily_gl_usd": 1617.6,
+      "units": 16188196.67
+    },
+    {
+      "date": "2025-04-01",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0063,
+      "aum_usd": 16290182.31,
+      "aum_ngn": 25249782580.5,
+      "daily_gl_usd": 21044.66,
+      "units": 16166015.39
+    },
+    {
+      "date": "2025-04-02",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0067,
+      "aum_usd": 16274327.69,
+      "aum_ngn": 25225207919.5,
+      "daily_gl_usd": 6466.41,
+      "units": 16148333.64
+    },
+    {
+      "date": "2025-04-03",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.008,
+      "aum_usd": 16277520.31,
+      "aum_ngn": 25230156480.5,
+      "daily_gl_usd": 20992.83,
+      "units": 16178375.64
+    },
+    {
+      "date": "2025-04-04",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0084,
+      "aum_usd": 16314273.99,
+      "aum_ngn": 25287124684.5,
+      "daily_gl_usd": 6471.35,
+      "units": 16180366.76
+    },
+    {
+      "date": "2025-04-07",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0084,
+      "aum_usd": 16316281.84,
+      "aum_ngn": 25290236852.0,
+      "daily_gl_usd": 0.0,
+      "units": 16187916.39
+    },
+    {
+      "date": "2025-04-08",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0087,
+      "aum_usd": 16328751.26,
+      "aum_ngn": 25309564453.0,
+      "daily_gl_usd": 4856.37,
+      "units": 16139347.04
+    },
+    {
+      "date": "2025-04-09",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0094,
+      "aum_usd": 16291056.9,
+      "aum_ngn": 25251138195.0,
+      "daily_gl_usd": 11297.54,
+      "units": 16172270.74
+    },
+    {
+      "date": "2025-04-10",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0091,
+      "aum_usd": 16319438.4,
+      "aum_ngn": 25295129520.0,
+      "daily_gl_usd": -4851.68,
+      "units": 16170925.28
+    },
+    {
+      "date": "2025-04-11",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0097,
+      "aum_usd": 16327783.25,
+      "aum_ngn": 25308064037.5,
+      "daily_gl_usd": 9702.56,
+      "units": 16153021.2
+    },
+    {
+      "date": "2025-04-14",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0101,
+      "aum_usd": 16316166.72,
+      "aum_ngn": 25290058416.0,
+      "daily_gl_usd": 6461.21,
+      "units": 16198550.02
+    },
+    {
+      "date": "2025-04-15",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0102,
+      "aum_usd": 16363775.23,
+      "aum_ngn": 25363851606.5,
+      "daily_gl_usd": 1619.86,
+      "units": 16183489.32
+    },
+    {
+      "date": "2025-04-16",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0096,
+      "aum_usd": 16338850.82,
+      "aum_ngn": 25325218771.0,
+      "daily_gl_usd": -9710.09,
+      "units": 16287781.11
+    },
+    {
+      "date": "2025-04-17",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0094,
+      "aum_usd": 16440886.25,
+      "aum_ngn": 25483373687.5,
+      "daily_gl_usd": -3257.56,
+      "units": 16266015.11
+    },
+    {
+      "date": "2025-04-18",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0093,
+      "aum_usd": 16417289.05,
+      "aum_ngn": 25446798027.5,
+      "daily_gl_usd": -1626.6,
+      "units": 16270700.59
+    },
+    {
+      "date": "2025-04-21",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0096,
+      "aum_usd": 16426899.31,
+      "aum_ngn": 25461693930.5,
+      "daily_gl_usd": 4881.21,
+      "units": 16306397.53
+    },
+    {
+      "date": "2025-04-22",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0094,
+      "aum_usd": 16459677.67,
+      "aum_ngn": 25512500388.5,
+      "daily_gl_usd": -3261.28,
+      "units": 16300494.52
+    },
+    {
+      "date": "2025-04-23",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0096,
+      "aum_usd": 16456979.27,
+      "aum_ngn": 25508317868.5,
+      "daily_gl_usd": 3260.1,
+      "units": 16319307.53
+    },
+    {
+      "date": "2025-04-24",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0095,
+      "aum_usd": 16474340.96,
+      "aum_ngn": 25535228488.0,
+      "daily_gl_usd": -1631.93,
+      "units": 16308567.27
+    },
+    {
+      "date": "2025-04-25",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0107,
+      "aum_usd": 16483068.94,
+      "aum_ngn": 25548756857.0,
+      "daily_gl_usd": 19570.28,
+      "units": 16278900.82
+    },
+    {
+      "date": "2025-04-28",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0113,
+      "aum_usd": 16462852.4,
+      "aum_ngn": 25517421220.0,
+      "daily_gl_usd": 9767.34,
+      "units": 16295750.18
+    },
+    {
+      "date": "2025-04-29",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0113,
+      "aum_usd": 16479892.16,
+      "aum_ngn": 25543832848.0,
+      "daily_gl_usd": 0.0,
+      "units": 16282506.58
+    },
+    {
+      "date": "2025-04-30",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0124,
+      "aum_usd": 16484409.66,
+      "aum_ngn": 25550834973.0,
+      "daily_gl_usd": 17910.76,
+      "units": 16345356.47
+    },
+    {
+      "date": "2025-05-01",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.012,
+      "aum_usd": 16541500.75,
+      "aum_ngn": 25639326162.5,
+      "daily_gl_usd": -6538.14,
+      "units": 16335928.9
+    },
+    {
+      "date": "2025-05-02",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0124,
+      "aum_usd": 16538494.42,
+      "aum_ngn": 25634666351.0,
+      "daily_gl_usd": 6534.37,
+      "units": 16284551.88
+    },
+    {
+      "date": "2025-05-05",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0127,
+      "aum_usd": 16491365.69,
+      "aum_ngn": 25561616819.5,
+      "daily_gl_usd": 4885.37,
+      "units": 16304753.92
+    },
+    {
+      "date": "2025-05-06",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0123,
+      "aum_usd": 16505302.4,
+      "aum_ngn": 25583218720.0,
+      "daily_gl_usd": -6521.9,
+      "units": 16325645.21
+    },
+    {
+      "date": "2025-05-07",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0115,
+      "aum_usd": 16513390.13,
+      "aum_ngn": 25595754701.5,
+      "daily_gl_usd": -13060.52,
+      "units": 16343030.48
+    },
+    {
+      "date": "2025-05-08",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0109,
+      "aum_usd": 16521169.51,
+      "aum_ngn": 25607812740.5,
+      "daily_gl_usd": -9805.82,
+      "units": 16266152.25
+    },
+    {
+      "date": "2025-05-09",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0116,
+      "aum_usd": 16454839.62,
+      "aum_ngn": 25505001411.0,
+      "daily_gl_usd": 11386.31,
+      "units": 16291802.74
+    },
+    {
+      "date": "2025-05-12",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0111,
+      "aum_usd": 16472641.75,
+      "aum_ngn": 25532594712.5,
+      "daily_gl_usd": -8145.9,
+      "units": 16353191.95
+    },
+    {
+      "date": "2025-05-13",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0113,
+      "aum_usd": 16537983.02,
+      "aum_ngn": 25633873681.0,
+      "daily_gl_usd": 3270.64,
+      "units": 16380977.98
+    },
+    {
+      "date": "2025-05-14",
+      "product": "Money Market Fund",
+      "slug": "money-market",
+      "nav": 1.0109,
+      "aum_usd": 16559530.64,
+      "aum_ngn": 25667272492.0,
+      "daily_gl_usd": -6552.39,
+      "units": 16398412.72
+    },
+    {
+      "date": "2025-01-02",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4503,
+      "aum_usd": 13072732.42,
+      "aum_ngn": 20262735251.0,
+      "daily_gl_usd": 2704.14,
+      "units": 9058268.91
+    },
+    {
+      "date": "2025-01-03",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4398,
+      "aum_usd": 13042095.58,
+      "aum_ngn": 20215248149.0,
+      "daily_gl_usd": -95111.82,
+      "units": 9074488.36
+    },
+    {
+      "date": "2025-01-06",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4383,
+      "aum_usd": 13051836.61,
+      "aum_ngn": 20230346745.5,
+      "daily_gl_usd": -13611.73,
+      "units": 9076299.67
+    },
+    {
+      "date": "2025-01-07",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4495,
+      "aum_usd": 13156096.37,
+      "aum_ngn": 20391949373.5,
+      "daily_gl_usd": 101654.56,
+      "units": 9079774.57
+    },
+    {
+      "date": "2025-01-08",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4628,
+      "aum_usd": 13281894.24,
+      "aum_ngn": 20586936072.0,
+      "daily_gl_usd": 120761.0,
+      "units": 9075377.27
+    },
+    {
+      "date": "2025-01-09",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4651,
+      "aum_usd": 13296335.24,
+      "aum_ngn": 20609319622.0,
+      "daily_gl_usd": 20873.37,
+      "units": 9070098.17
+    },
+    {
+      "date": "2025-01-10",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4613,
+      "aum_usd": 13254134.45,
+      "aum_ngn": 20543908397.5,
+      "daily_gl_usd": -34466.37,
+      "units": 9074859.66
+    },
+    {
+      "date": "2025-01-13",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4599,
+      "aum_usd": 13248387.62,
+      "aum_ngn": 20535000811.0,
+      "daily_gl_usd": -12704.8,
+      "units": 9082164.77
+    },
+    {
+      "date": "2025-01-14",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4479,
+      "aum_usd": 13150066.37,
+      "aum_ngn": 20382602873.5,
+      "daily_gl_usd": -108985.98,
+      "units": 9122171.12
+    },
+    {
+      "date": "2025-01-15",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4472,
+      "aum_usd": 13201606.05,
+      "aum_ngn": 20462489377.5,
+      "daily_gl_usd": -6385.52,
+      "units": 9157618.15
+    },
+    {
+      "date": "2025-01-16",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4417,
+      "aum_usd": 13202538.09,
+      "aum_ngn": 20463934039.5,
+      "daily_gl_usd": -50366.9,
+      "units": 9166639.06
+    },
+    {
+      "date": "2025-01-17",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4602,
+      "aum_usd": 13385126.36,
+      "aum_ngn": 20746945858.0,
+      "daily_gl_usd": 169582.82,
+      "units": 9154360.73
+    },
+    {
+      "date": "2025-01-20",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4518,
+      "aum_usd": 13290300.91,
+      "aum_ngn": 20599966410.5,
+      "daily_gl_usd": -76896.63,
+      "units": 9148016.58
+    },
+    {
+      "date": "2025-01-21",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4548,
+      "aum_usd": 13308534.53,
+      "aum_ngn": 20628228521.5,
+      "daily_gl_usd": 27444.05,
+      "units": 9164361.16
+    },
+    {
+      "date": "2025-01-22",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4626,
+      "aum_usd": 13403794.64,
+      "aum_ngn": 20775881692.0,
+      "daily_gl_usd": 71482.02,
+      "units": 9163316.2
+    },
+    {
+      "date": "2025-01-23",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4535,
+      "aum_usd": 13318880.09,
+      "aum_ngn": 20644264139.5,
+      "daily_gl_usd": -83386.18,
+      "units": 9159008.89
+    },
+    {
+      "date": "2025-01-24",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.461,
+      "aum_usd": 13381311.99,
+      "aum_ngn": 20741033584.5,
+      "daily_gl_usd": 68692.57,
+      "units": 9171202.51
+    },
+    {
+      "date": "2025-01-27",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4499,
+      "aum_usd": 13297326.52,
+      "aum_ngn": 20610856106.0,
+      "daily_gl_usd": -101800.35,
+      "units": 9174228.07
+    },
+    {
+      "date": "2025-01-28",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4583,
+      "aum_usd": 13378776.79,
+      "aum_ngn": 20737104024.5,
+      "daily_gl_usd": 77063.52,
+      "units": 9216916.63
+    },
+    {
+      "date": "2025-01-29",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4619,
+      "aum_usd": 13474210.42,
+      "aum_ngn": 20885026151.0,
+      "daily_gl_usd": 33180.9,
+      "units": 9226305.03
+    },
+    {
+      "date": "2025-01-30",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4549,
+      "aum_usd": 13423351.18,
+      "aum_ngn": 20806194329.0,
+      "daily_gl_usd": -64584.14,
+      "units": 9214435.52
+    },
+    {
+      "date": "2025-01-31",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4555,
+      "aum_usd": 13411610.89,
+      "aum_ngn": 20787996879.5,
+      "daily_gl_usd": 5528.66,
+      "units": 9227394.66
+    },
+    {
+      "date": "2025-02-03",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4592,
+      "aum_usd": 13464614.28,
+      "aum_ngn": 20870152134.0,
+      "daily_gl_usd": 34141.36,
+      "units": 9222260.38
+    },
+    {
+      "date": "2025-02-04",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4528,
+      "aum_usd": 13398099.87,
+      "aum_ngn": 20767054798.5,
+      "daily_gl_usd": -59022.47,
+      "units": 9211603.47
+    },
+    {
+      "date": "2025-02-05",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4464,
+      "aum_usd": 13323663.25,
+      "aum_ngn": 20651678037.5,
+      "daily_gl_usd": -58954.26,
+      "units": 9227141.77
+    },
+    {
+      "date": "2025-02-06",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4333,
+      "aum_usd": 13225262.3,
+      "aum_ngn": 20499156565.0,
+      "daily_gl_usd": -120875.56,
+      "units": 9224682.22
+    },
+    {
+      "date": "2025-02-07",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4362,
+      "aum_usd": 13248488.6,
+      "aum_ngn": 20535157330.0,
+      "daily_gl_usd": 26751.58,
+      "units": 9256452.26
+    },
+    {
+      "date": "2025-02-10",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4369,
+      "aum_usd": 13300596.25,
+      "aum_ngn": 20615924187.5,
+      "daily_gl_usd": 6479.52,
+      "units": 9278691.51
+    },
+    {
+      "date": "2025-02-11",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4349,
+      "aum_usd": 13313994.45,
+      "aum_ngn": 20636691397.5,
+      "daily_gl_usd": -18557.38,
+      "units": 9268588.8
+    },
+    {
+      "date": "2025-02-12",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4313,
+      "aum_usd": 13266131.15,
+      "aum_ngn": 20562503282.5,
+      "daily_gl_usd": -33366.92,
+      "units": 9300608.73
+    },
+    {
+      "date": "2025-02-13",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4373,
+      "aum_usd": 13367764.93,
+      "aum_ngn": 20720035641.5,
+      "daily_gl_usd": 55803.65,
+      "units": 9313395.17
+    },
+    {
+      "date": "2025-02-14",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4567,
+      "aum_usd": 13566822.74,
+      "aum_ngn": 21028575247.0,
+      "daily_gl_usd": 180679.87,
+      "units": 9316518.11
+    },
+    {
+      "date": "2025-02-17",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4606,
+      "aum_usd": 13607706.35,
+      "aum_ngn": 21091944842.5,
+      "daily_gl_usd": 36334.42,
+      "units": 9325976.08
+    },
+    {
+      "date": "2025-02-18",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4596,
+      "aum_usd": 13612194.69,
+      "aum_ngn": 21098901769.5,
+      "daily_gl_usd": -9325.98,
+      "units": 9372907.59
+    },
+    {
+      "date": "2025-02-19",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4687,
+      "aum_usd": 13765989.38,
+      "aum_ngn": 21337283539.0,
+      "daily_gl_usd": 85293.46,
+      "units": 9350422.37
+    },
+    {
+      "date": "2025-02-20",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4666,
+      "aum_usd": 13713329.44,
+      "aum_ngn": 21255660632.0,
+      "daily_gl_usd": -19635.89,
+      "units": 9362172.79
+    },
+    {
+      "date": "2025-02-21",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4715,
+      "aum_usd": 13776437.26,
+      "aum_ngn": 21353477753.0,
+      "daily_gl_usd": 45874.65,
+      "units": 9340668.87
+    },
+    {
+      "date": "2025-02-24",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4585,
+      "aum_usd": 13623365.55,
+      "aum_ngn": 21116216602.5,
+      "daily_gl_usd": -121428.7,
+      "units": 9308791.65
+    },
+    {
+      "date": "2025-02-25",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4584,
+      "aum_usd": 13575941.75,
+      "aum_ngn": 21042709712.5,
+      "daily_gl_usd": -930.88,
+      "units": 9310593.78
+    },
+    {
+      "date": "2025-02-26",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4607,
+      "aum_usd": 13599984.33,
+      "aum_ngn": 21079975711.5,
+      "daily_gl_usd": 21414.37,
+      "units": 9299985.75
+    },
+    {
+      "date": "2025-02-27",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4538,
+      "aum_usd": 13520319.29,
+      "aum_ngn": 20956494899.5,
+      "daily_gl_usd": -64169.9,
+      "units": 9266077.17
+    },
+    {
+      "date": "2025-02-28",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.456,
+      "aum_usd": 13491408.36,
+      "aum_ngn": 20911682958.0,
+      "daily_gl_usd": 20385.37,
+      "units": 9276641.5
+    },
+    {
+      "date": "2025-03-03",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4621,
+      "aum_usd": 13563377.53,
+      "aum_ngn": 21023235171.5,
+      "daily_gl_usd": 56587.51,
+      "units": 9295024.01
+    },
+    {
+      "date": "2025-03-04",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4613,
+      "aum_usd": 13582818.59,
+      "aum_ngn": 21053368814.5,
+      "daily_gl_usd": -7436.02,
+      "units": 9323824.85
+    },
+    {
+      "date": "2025-03-05",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4608,
+      "aum_usd": 13620243.33,
+      "aum_ngn": 21111377161.5,
+      "daily_gl_usd": -4661.91,
+      "units": 9315231.33
+    },
+    {
+      "date": "2025-03-06",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4581,
+      "aum_usd": 13582538.8,
+      "aum_ngn": 21052935140.0,
+      "daily_gl_usd": -25151.12,
+      "units": 9308062.11
+    },
+    {
+      "date": "2025-03-07",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4458,
+      "aum_usd": 13457596.2,
+      "aum_ngn": 20859274110.0,
+      "daily_gl_usd": -114489.16,
+      "units": 9314695.52
+    },
+    {
+      "date": "2025-03-10",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4475,
+      "aum_usd": 13483021.77,
+      "aum_ngn": 20898683743.5,
+      "daily_gl_usd": 15834.98,
+      "units": 9311672.61
+    },
+    {
+      "date": "2025-03-11",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4437,
+      "aum_usd": 13443261.74,
+      "aum_ngn": 20837055697.0,
+      "daily_gl_usd": -35384.36,
+      "units": 9322321.51
+    },
+    {
+      "date": "2025-03-12",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4539,
+      "aum_usd": 13553723.24,
+      "aum_ngn": 21008271022.0,
+      "daily_gl_usd": 95087.68,
+      "units": 9326763.69
+    },
+    {
+      "date": "2025-03-13",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4512,
+      "aum_usd": 13534999.47,
+      "aum_ngn": 20979249178.5,
+      "daily_gl_usd": -25182.26,
+      "units": 9319461.82
+    },
+    {
+      "date": "2025-03-14",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4511,
+      "aum_usd": 13523471.05,
+      "aum_ngn": 20961380127.5,
+      "daily_gl_usd": -931.95,
+      "units": 9299615.73
+    },
+    {
+      "date": "2025-03-17",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4507,
+      "aum_usd": 13490952.55,
+      "aum_ngn": 20910976452.5,
+      "daily_gl_usd": -3719.85,
+      "units": 9304473.52
+    },
+    {
+      "date": "2025-03-18",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4617,
+      "aum_usd": 13600348.95,
+      "aum_ngn": 21080540872.5,
+      "daily_gl_usd": 102349.21,
+      "units": 9325752.37
+    },
+    {
+      "date": "2025-03-19",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.468,
+      "aum_usd": 13690204.47,
+      "aum_ngn": 21219816928.5,
+      "daily_gl_usd": 58752.24,
+      "units": 9316185.1
+    },
+    {
+      "date": "2025-03-20",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4722,
+      "aum_usd": 13715287.71,
+      "aum_ngn": 21258695950.5,
+      "daily_gl_usd": 39127.98,
+      "units": 9298682.18
+    },
+    {
+      "date": "2025-03-21",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4743,
+      "aum_usd": 13709047.14,
+      "aum_ngn": 21249023067.0,
+      "daily_gl_usd": 19527.23,
+      "units": 9310189.06
+    },
+    {
+      "date": "2025-03-24",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4701,
+      "aum_usd": 13686908.94,
+      "aum_ngn": 21214708857.0,
+      "daily_gl_usd": -39102.79,
+      "units": 9351142.35
+    },
+    {
+      "date": "2025-03-25",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4737,
+      "aum_usd": 13780778.48,
+      "aum_ngn": 21360206644.0,
+      "daily_gl_usd": 33664.11,
+      "units": 9319297.44
+    },
+    {
+      "date": "2025-03-26",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4773,
+      "aum_usd": 13767398.11,
+      "aum_ngn": 21339467070.5,
+      "daily_gl_usd": 33549.47,
+      "units": 9315431.57
+    },
+    {
+      "date": "2025-03-27",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4776,
+      "aum_usd": 13764481.69,
+      "aum_ngn": 21334946619.5,
+      "daily_gl_usd": 2794.63,
+      "units": 9327835.35
+    },
+    {
+      "date": "2025-03-28",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4802,
+      "aum_usd": 13807061.88,
+      "aum_ngn": 21400945914.0,
+      "daily_gl_usd": 24252.37,
+      "units": 9293524.74
+    },
+    {
+      "date": "2025-03-31",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4736,
+      "aum_usd": 13694938.06,
+      "aum_ngn": 21227153993.0,
+      "daily_gl_usd": -61337.26,
+      "units": 9311602.96
+    },
+    {
+      "date": "2025-04-01",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4816,
+      "aum_usd": 13796070.94,
+      "aum_ngn": 21383909957.0,
+      "daily_gl_usd": 74492.82,
+      "units": 9350770.41
+    },
+    {
+      "date": "2025-04-02",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4926,
+      "aum_usd": 13956959.91,
+      "aum_ngn": 21633287860.5,
+      "daily_gl_usd": 102858.47,
+      "units": 9316069.01
+    },
+    {
+      "date": "2025-04-03",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.4975,
+      "aum_usd": 13950813.35,
+      "aum_ngn": 21623760692.5,
+      "daily_gl_usd": 45648.74,
+      "units": 9284090.86
+    },
+    {
+      "date": "2025-04-04",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5075,
+      "aum_usd": 13995766.97,
+      "aum_ngn": 21693438803.5,
+      "daily_gl_usd": 92840.91,
+      "units": 9292508.73
+    },
+    {
+      "date": "2025-04-07",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5009,
+      "aum_usd": 13947126.36,
+      "aum_ngn": 21618045858.0,
+      "daily_gl_usd": -61330.56,
+      "units": 9333579.78
+    },
+    {
+      "date": "2025-04-08",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5051,
+      "aum_usd": 14047970.93,
+      "aum_ngn": 21774354941.5,
+      "daily_gl_usd": 39201.04,
+      "units": 9302010.83
+    },
+    {
+      "date": "2025-04-09",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5072,
+      "aum_usd": 14019990.73,
+      "aum_ngn": 21730985631.5,
+      "daily_gl_usd": 19534.22,
+      "units": 9292129.5
+    },
+    {
+      "date": "2025-04-10",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5082,
+      "aum_usd": 14014389.71,
+      "aum_ngn": 21722304050.5,
+      "daily_gl_usd": 9292.13,
+      "units": 9287201.05
+    },
+    {
+      "date": "2025-04-11",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5168,
+      "aum_usd": 14086826.55,
+      "aum_ngn": 21834581152.5,
+      "daily_gl_usd": 79869.93,
+      "units": 9264479.24
+    },
+    {
+      "date": "2025-04-14",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.519,
+      "aum_usd": 14072743.96,
+      "aum_ngn": 21812753138.0,
+      "daily_gl_usd": 20381.85,
+      "units": 9301800.05
+    },
+    {
+      "date": "2025-04-15",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5143,
+      "aum_usd": 14085715.81,
+      "aum_ngn": 21832859505.5,
+      "daily_gl_usd": -43718.46,
+      "units": 9309439.59
+    },
+    {
+      "date": "2025-04-16",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5158,
+      "aum_usd": 14111248.53,
+      "aum_ngn": 21872435221.5,
+      "daily_gl_usd": 13964.16,
+      "units": 9300321.89
+    },
+    {
+      "date": "2025-04-17",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.52,
+      "aum_usd": 14136489.27,
+      "aum_ngn": 21911558368.5,
+      "daily_gl_usd": 39061.35,
+      "units": 9305847.21
+    },
+    {
+      "date": "2025-04-18",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5146,
+      "aum_usd": 14094636.19,
+      "aum_ngn": 21846686094.5,
+      "daily_gl_usd": -50251.57,
+      "units": 9342363.66
+    },
+    {
+      "date": "2025-04-21",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5197,
+      "aum_usd": 14197590.05,
+      "aum_ngn": 22006264577.5,
+      "daily_gl_usd": 47646.05,
+      "units": 9342978.26
+    },
+    {
+      "date": "2025-04-22",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5161,
+      "aum_usd": 14164889.33,
+      "aum_ngn": 21955578461.5,
+      "daily_gl_usd": -33634.72,
+      "units": 9332058.88
+    },
+    {
+      "date": "2025-04-23",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5239,
+      "aum_usd": 14221124.53,
+      "aum_ngn": 22042743021.5,
+      "daily_gl_usd": 72790.06,
+      "units": 9333057.82
+    },
+    {
+      "date": "2025-04-24",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.527,
+      "aum_usd": 14251579.29,
+      "aum_ngn": 22089947899.5,
+      "daily_gl_usd": 28932.48,
+      "units": 9333347.95
+    },
+    {
+      "date": "2025-04-25",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5311,
+      "aum_usd": 14290289.05,
+      "aum_ngn": 22149948027.5,
+      "daily_gl_usd": 38266.73,
+      "units": 9334916.34
+    },
+    {
+      "date": "2025-04-28",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5361,
+      "aum_usd": 14339364.99,
+      "aum_ngn": 22226015734.5,
+      "daily_gl_usd": 46674.58,
+      "units": 9335229.79
+    },
+    {
+      "date": "2025-04-29",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5415,
+      "aum_usd": 14390256.72,
+      "aum_ngn": 22304897916.0,
+      "daily_gl_usd": 50410.24,
+      "units": 9351517.6
+    },
+    {
+      "date": "2025-04-30",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5411,
+      "aum_usd": 14411623.78,
+      "aum_ngn": 22338016859.0,
+      "daily_gl_usd": -3740.61,
+      "units": 9339177.77
+    },
+    {
+      "date": "2025-05-01",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5356,
+      "aum_usd": 14341241.38,
+      "aum_ngn": 22228924139.0,
+      "daily_gl_usd": -51365.48,
+      "units": 9329077.69
+    },
+    {
+      "date": "2025-05-02",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5299,
+      "aum_usd": 14272555.96,
+      "aum_ngn": 22122461738.0,
+      "daily_gl_usd": -53175.74,
+      "units": 9348963.49
+    },
+    {
+      "date": "2025-05-05",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5299,
+      "aum_usd": 14302979.24,
+      "aum_ngn": 22169617822.0,
+      "daily_gl_usd": 0.0,
+      "units": 9382060.71
+    },
+    {
+      "date": "2025-05-06",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5442,
+      "aum_usd": 14487778.14,
+      "aum_ngn": 22456056117.0,
+      "daily_gl_usd": 134163.47,
+      "units": 9386268.04
+    },
+    {
+      "date": "2025-05-07",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5349,
+      "aum_usd": 14406982.82,
+      "aum_ngn": 22330823371.0,
+      "daily_gl_usd": -87292.29,
+      "units": 9382861.7
+    },
+    {
+      "date": "2025-05-08",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5347,
+      "aum_usd": 14399877.85,
+      "aum_ngn": 22319810667.5,
+      "daily_gl_usd": -1876.57,
+      "units": 9358683.15
+    },
+    {
+      "date": "2025-05-09",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5335,
+      "aum_usd": 14351540.61,
+      "aum_ngn": 22244887945.5,
+      "daily_gl_usd": -11230.42,
+      "units": 9367797.5
+    },
+    {
+      "date": "2025-05-12",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.531,
+      "aum_usd": 14342097.97,
+      "aum_ngn": 22230251853.5,
+      "daily_gl_usd": -23419.49,
+      "units": 9357147.7
+    },
+    {
+      "date": "2025-05-13",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.5267,
+      "aum_usd": 14285557.4,
+      "aum_ngn": 22142613970.0,
+      "daily_gl_usd": -40235.74,
+      "units": 9394327.09
+    },
+    {
+      "date": "2025-05-14",
+      "product": "Eurobond Fund",
+      "slug": "eurobond",
+      "nav": 1.526,
+      "aum_usd": 14335743.14,
+      "aum_ngn": 22220401867.0,
+      "daily_gl_usd": -6576.03,
+      "units": 9382491.55
+    },
+    {
+      "date": "2025-01-02",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.1686,
+      "aum_usd": 30314388.85,
+      "aum_ngn": 46987302717.5,
+      "daily_gl_usd": -300407.69,
+      "units": 9581519.39
+    },
+    {
+      "date": "2025-01-03",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.1643,
+      "aum_usd": 30318801.82,
+      "aum_ngn": 46994142821.0,
+      "daily_gl_usd": -41200.53,
+      "units": 9594943.09
+    },
+    {
+      "date": "2025-01-06",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0864,
+      "aum_usd": 29613832.36,
+      "aum_ngn": 45901440158.0,
+      "daily_gl_usd": -747446.07,
+      "units": 9620622.19
+    },
+    {
+      "date": "2025-01-07",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0524,
+      "aum_usd": 29365987.17,
+      "aum_ngn": 45517280113.5,
+      "daily_gl_usd": -327101.15,
+      "units": 9587182.44
+    },
+    {
+      "date": "2025-01-08",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0304,
+      "aum_usd": 29052997.66,
+      "aum_ngn": 45032146373.0,
+      "daily_gl_usd": -210918.01,
+      "units": 9580247.89
+    },
+    {
+      "date": "2025-01-09",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0306,
+      "aum_usd": 29033899.26,
+      "aum_ngn": 45002543853.0,
+      "daily_gl_usd": 1916.05,
+      "units": 9583918.01
+    },
+    {
+      "date": "2025-01-10",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.023,
+      "aum_usd": 28972184.14,
+      "aum_ngn": 44906885417.0,
+      "daily_gl_usd": -72837.78,
+      "units": 9607527.59
+    },
+    {
+      "date": "2025-01-13",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9778,
+      "aum_usd": 28609295.67,
+      "aum_ngn": 44344408288.5,
+      "daily_gl_usd": -434260.25,
+      "units": 9597873.34
+    },
+    {
+      "date": "2025-01-14",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9413,
+      "aum_usd": 28230224.85,
+      "aum_ngn": 43756848517.5,
+      "daily_gl_usd": -350322.38,
+      "units": 9606238.28
+    },
+    {
+      "date": "2025-01-15",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9515,
+      "aum_usd": 28352812.27,
+      "aum_ngn": 43946859018.5,
+      "daily_gl_usd": 97983.63,
+      "units": 9631269.35
+    },
+    {
+      "date": "2025-01-16",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": null,
+      "aum_usd": 28932333.11,
+      "aum_ngn": 44845116320.5,
+      "daily_gl_usd": 505641.64,
+      "units": 9615139.68
+    },
+    {
+      "date": "2025-01-17",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0125,
+      "aum_usd": 28965608.28,
+      "aum_ngn": 44896692834.0,
+      "daily_gl_usd": 81728.69,
+      "units": 9626072.18
+    },
+    {
+      "date": "2025-01-20",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9628,
+      "aum_usd": 28520126.67,
+      "aum_ngn": 44206196338.5,
+      "daily_gl_usd": -478415.79,
+      "units": 9627280.44
+    },
+    {
+      "date": "2025-01-21",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9305,
+      "aum_usd": 28212745.34,
+      "aum_ngn": 43729755277.0,
+      "daily_gl_usd": -310961.16,
+      "units": 9661723.99
+    },
+    {
+      "date": "2025-01-22",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.932,
+      "aum_usd": 28328174.73,
+      "aum_ngn": 43908670831.5,
+      "daily_gl_usd": 14492.59,
+      "units": 9636705.28
+    },
+    {
+      "date": "2025-01-23",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9369,
+      "aum_usd": 28302039.75,
+      "aum_ngn": 43868161612.5,
+      "daily_gl_usd": 47219.86,
+      "units": 9653241.41
+    },
+    {
+      "date": "2025-01-24",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9642,
+      "aum_usd": 28614138.2,
+      "aum_ngn": 44351914210.0,
+      "daily_gl_usd": 263533.49,
+      "units": 9659314.55
+    },
+    {
+      "date": "2025-01-27",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.897,
+      "aum_usd": 27983034.26,
+      "aum_ngn": 43373703103.0,
+      "daily_gl_usd": -649105.94,
+      "units": 9669030.43
+    },
+    {
+      "date": "2025-01-28",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9304,
+      "aum_usd": 28334126.77,
+      "aum_ngn": 43917896493.5,
+      "daily_gl_usd": 322945.62,
+      "units": 9681736.93
+    },
+    {
+      "date": "2025-01-29",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9157,
+      "aum_usd": 28229040.35,
+      "aum_ngn": 43755012542.5,
+      "daily_gl_usd": -142321.53,
+      "units": 9676340.37
+    },
+    {
+      "date": "2025-01-30",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9034,
+      "aum_usd": 28094286.63,
+      "aum_ngn": 43546144276.5,
+      "daily_gl_usd": -119018.99,
+      "units": 9658881.23
+    },
+    {
+      "date": "2025-01-31",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9065,
+      "aum_usd": 28073538.3,
+      "aum_ngn": 43513984365.0,
+      "daily_gl_usd": 29942.53,
+      "units": 9690948.16
+    },
+    {
+      "date": "2025-02-03",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9658,
+      "aum_usd": 28741414.07,
+      "aum_ngn": 44549191808.5,
+      "daily_gl_usd": 574673.23,
+      "units": 9695950.24
+    },
+    {
+      "date": "2025-02-04",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9691,
+      "aum_usd": 28788245.87,
+      "aum_ngn": 44621781098.5,
+      "daily_gl_usd": 31996.64,
+      "units": 9690694.73
+    },
+    {
+      "date": "2025-02-05",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9505,
+      "aum_usd": 28592394.79,
+      "aum_ngn": 44318211924.5,
+      "daily_gl_usd": -180246.92,
+      "units": 9700034.17
+    },
+    {
+      "date": "2025-02-06",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.993,
+      "aum_usd": 29032202.27,
+      "aum_ngn": 44999913518.5,
+      "daily_gl_usd": 412251.45,
+      "units": 9697796.08
+    },
+    {
+      "date": "2025-02-07",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.02,
+      "aum_usd": 29287344.15,
+      "aum_ngn": 45395383432.5,
+      "daily_gl_usd": 261840.49,
+      "units": 9706232.19
+    },
+    {
+      "date": "2025-02-10",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0444,
+      "aum_usd": 29549653.28,
+      "aum_ngn": 45801962584.0,
+      "daily_gl_usd": 236832.07,
+      "units": 9692642.08
+    },
+    {
+      "date": "2025-02-11",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0628,
+      "aum_usd": 29686624.15,
+      "aum_ngn": 46014267432.5,
+      "daily_gl_usd": 178344.61,
+      "units": 9669236.83
+    },
+    {
+      "date": "2025-02-12",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.1133,
+      "aum_usd": 30103235.04,
+      "aum_ngn": 46660014312.0,
+      "daily_gl_usd": 488296.46,
+      "units": 9671127.22
+    },
+    {
+      "date": "2025-02-13",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.1894,
+      "aum_usd": 30845093.15,
+      "aum_ngn": 47809894382.5,
+      "daily_gl_usd": 735972.78,
+      "units": 9662409.9
+    },
+    {
+      "date": "2025-02-14",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.1443,
+      "aum_usd": 30381515.45,
+      "aum_ngn": 47091348947.5,
+      "daily_gl_usd": -435774.69,
+      "units": 9646247.34
+    },
+    {
+      "date": "2025-02-17",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0745,
+      "aum_usd": 29657387.46,
+      "aum_ngn": 45968950563.0,
+      "daily_gl_usd": -673308.06,
+      "units": 9649014.61
+    },
+    {
+      "date": "2025-02-18",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0006,
+      "aum_usd": 28952833.24,
+      "aum_ngn": 44876891522.0,
+      "daily_gl_usd": -713062.18,
+      "units": 9640678.26
+    },
+    {
+      "date": "2025-02-19",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0002,
+      "aum_usd": 28923962.93,
+      "aum_ngn": 44832142541.5,
+      "daily_gl_usd": -3856.27,
+      "units": 9622673.96
+    },
+    {
+      "date": "2025-02-20",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9998,
+      "aum_usd": 28866097.33,
+      "aum_ngn": 44742450861.5,
+      "daily_gl_usd": -3849.07,
+      "units": 9641003.47
+    },
+    {
+      "date": "2025-02-21",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9612,
+      "aum_usd": 28548939.46,
+      "aum_ngn": 44250856163.0,
+      "daily_gl_usd": -372142.73,
+      "units": 9619855.39
+    },
+    {
+      "date": "2025-02-24",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9129,
+      "aum_usd": 28021676.76,
+      "aum_ngn": 43433598978.0,
+      "daily_gl_usd": -464639.02,
+      "units": 9620099.2
+    },
+    {
+      "date": "2025-02-25",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9119,
+      "aum_usd": 28012766.85,
+      "aum_ngn": 43419788617.5,
+      "daily_gl_usd": -9620.1,
+      "units": 9631582.41
+    },
+    {
+      "date": "2025-02-26",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9069,
+      "aum_usd": 27998046.9,
+      "aum_ngn": 43396972695.0,
+      "daily_gl_usd": -48157.91,
+      "units": 9650389.8
+    },
+    {
+      "date": "2025-02-27",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8896,
+      "aum_usd": 27885766.35,
+      "aum_ngn": 43222937842.5,
+      "daily_gl_usd": -166951.74,
+      "units": 9676037.02
+    },
+    {
+      "date": "2025-02-28",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.907,
+      "aum_usd": 28128239.62,
+      "aum_ngn": 43598771411.0,
+      "daily_gl_usd": 168363.04,
+      "units": 9690629.92
+    },
+    {
+      "date": "2025-03-03",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8893,
+      "aum_usd": 27999137.02,
+      "aum_ngn": 43398662381.0,
+      "daily_gl_usd": -171524.15,
+      "units": 9666024.6
+    },
+    {
+      "date": "2025-03-04",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9231,
+      "aum_usd": 28254756.5,
+      "aum_ngn": 43794872575.0,
+      "daily_gl_usd": 326711.63,
+      "units": 9677659.52
+    },
+    {
+      "date": "2025-03-05",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8892,
+      "aum_usd": 27960693.9,
+      "aum_ngn": 43339075545.0,
+      "daily_gl_usd": -328072.66,
+      "units": 9676221.82
+    },
+    {
+      "date": "2025-03-06",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9001,
+      "aum_usd": 28062010.9,
+      "aum_ngn": 43496116895.0,
+      "daily_gl_usd": 105470.82,
+      "units": 9699557.83
+    },
+    {
+      "date": "2025-03-07",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9394,
+      "aum_usd": 28510880.29,
+      "aum_ngn": 44191864449.5,
+      "daily_gl_usd": 381192.62,
+      "units": 9688972.94
+    },
+    {
+      "date": "2025-03-10",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9172,
+      "aum_usd": 28264671.86,
+      "aum_ngn": 43810241383.0,
+      "daily_gl_usd": -215095.2,
+      "units": 9656864.55
+    },
+    {
+      "date": "2025-03-11",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9217,
+      "aum_usd": 28214461.16,
+      "aum_ngn": 43732414798.0,
+      "daily_gl_usd": 43455.89,
+      "units": 9641921.04
+    },
+    {
+      "date": "2025-03-12",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9555,
+      "aum_usd": 28496697.64,
+      "aum_ngn": 44169881342.0,
+      "daily_gl_usd": 325896.93,
+      "units": 9646442.85
+    },
+    {
+      "date": "2025-03-13",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9582,
+      "aum_usd": 28536107.22,
+      "aum_ngn": 44230966191.0,
+      "daily_gl_usd": 26045.4,
+      "units": 9612500.57
+    },
+    {
+      "date": "2025-03-14",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9948,
+      "aum_usd": 28787516.7,
+      "aum_ngn": 44620650885.0,
+      "daily_gl_usd": 351817.52,
+      "units": 9610566.39
+    },
+    {
+      "date": "2025-03-17",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9953,
+      "aum_usd": 28786529.52,
+      "aum_ngn": 44619120756.0,
+      "daily_gl_usd": 4805.28,
+      "units": 9590253.75
+    },
+    {
+      "date": "2025-03-18",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9763,
+      "aum_usd": 28543472.22,
+      "aum_ngn": 44242381941.0,
+      "daily_gl_usd": -182214.82,
+      "units": 9585909.26
+    },
+    {
+      "date": "2025-03-19",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9848,
+      "aum_usd": 28612021.96,
+      "aum_ngn": 44348634038.0,
+      "daily_gl_usd": 81480.23,
+      "units": 9609879.31
+    },
+    {
+      "date": "2025-03-20",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0179,
+      "aum_usd": 29001654.77,
+      "aum_ngn": 44952564893.5,
+      "daily_gl_usd": 318087.01,
+      "units": 9616878.4
+    },
+    {
+      "date": "2025-03-21",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0032,
+      "aum_usd": 28881409.22,
+      "aum_ngn": 44766184291.0,
+      "daily_gl_usd": -141368.11,
+      "units": 9603055.85
+    },
+    {
+      "date": "2025-03-24",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.025,
+      "aum_usd": 29049243.96,
+      "aum_ngn": 45026328138.0,
+      "daily_gl_usd": 209346.62,
+      "units": 9625456.23
+    },
+    {
+      "date": "2025-03-25",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0614,
+      "aum_usd": 29467371.71,
+      "aum_ngn": 45674426150.5,
+      "daily_gl_usd": 350366.61,
+      "units": 9648611.96
+    },
+    {
+      "date": "2025-03-26",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0989,
+      "aum_usd": 29900083.59,
+      "aum_ngn": 46345129564.5,
+      "daily_gl_usd": 361822.95,
+      "units": 9655728.36
+    },
+    {
+      "date": "2025-03-27",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0921,
+      "aum_usd": 29856477.67,
+      "aum_ngn": 46277540388.5,
+      "daily_gl_usd": -65658.95,
+      "units": 9657808.66
+    },
+    {
+      "date": "2025-03-28",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0808,
+      "aum_usd": 29753776.93,
+      "aum_ngn": 46118354241.5,
+      "daily_gl_usd": -109133.24,
+      "units": 9653520.37
+    },
+    {
+      "date": "2025-03-31",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0705,
+      "aum_usd": 29641134.29,
+      "aum_ngn": 45943758149.5,
+      "daily_gl_usd": -99431.26,
+      "units": 9658859.94
+    },
+    {
+      "date": "2025-04-01",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0533,
+      "aum_usd": 29491397.05,
+      "aum_ngn": 45711665427.5,
+      "daily_gl_usd": -166132.39,
+      "units": 9671898.22
+    },
+    {
+      "date": "2025-04-02",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0257,
+      "aum_usd": 29264262.43,
+      "aum_ngn": 45359606766.5,
+      "daily_gl_usd": -266944.39,
+      "units": 9704763.38
+    },
+    {
+      "date": "2025-04-03",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9829,
+      "aum_usd": 28948338.7,
+      "aum_ngn": 44869924985.0,
+      "daily_gl_usd": -415363.87,
+      "units": 9730962.86
+    },
+    {
+      "date": "2025-04-04",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9975,
+      "aum_usd": 29168561.16,
+      "aum_ngn": 45211269798.0,
+      "daily_gl_usd": 142072.06,
+      "units": 9721938.21
+    },
+    {
+      "date": "2025-04-07",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 3.0049,
+      "aum_usd": 29213452.13,
+      "aum_ngn": 45280850801.5,
+      "daily_gl_usd": 71942.34,
+      "units": 9727720.58
+    },
+    {
+      "date": "2025-04-08",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8554,
+      "aum_usd": 27776533.36,
+      "aum_ngn": 43053626708.0,
+      "daily_gl_usd": -1454294.23,
+      "units": 9711050.68
+    },
+    {
+      "date": "2025-04-09",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8274,
+      "aum_usd": 27457024.69,
+      "aum_ngn": 42558388269.5,
+      "daily_gl_usd": -271909.42,
+      "units": 9737711.78
+    },
+    {
+      "date": "2025-04-10",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8381,
+      "aum_usd": 27636599.81,
+      "aum_ngn": 42836729705.5,
+      "daily_gl_usd": 104193.52,
+      "units": 9713862.17
+    },
+    {
+      "date": "2025-04-11",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8414,
+      "aum_usd": 27600967.97,
+      "aum_ngn": 42781500353.5,
+      "daily_gl_usd": 32055.75,
+      "units": 9670271.8
+    },
+    {
+      "date": "2025-04-14",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8447,
+      "aum_usd": 27509022.19,
+      "aum_ngn": 42638984394.5,
+      "daily_gl_usd": 31911.9,
+      "units": 9677867.71
+    },
+    {
+      "date": "2025-04-15",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.856,
+      "aum_usd": 27639990.19,
+      "aum_ngn": 42841984794.5,
+      "daily_gl_usd": 109359.91,
+      "units": 9689960.95
+    },
+    {
+      "date": "2025-04-16",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8357,
+      "aum_usd": 27477822.27,
+      "aum_ngn": 42590624518.5,
+      "daily_gl_usd": -196706.21,
+      "units": 9671996.65
+    },
+    {
+      "date": "2025-04-17",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8474,
+      "aum_usd": 27540043.25,
+      "aum_ngn": 42687067037.5,
+      "daily_gl_usd": 113162.36,
+      "units": 9705254.79
+    },
+    {
+      "date": "2025-04-18",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8507,
+      "aum_usd": 27666769.84,
+      "aum_ngn": 42883493252.0,
+      "daily_gl_usd": 32027.34,
+      "units": 9697438.73
+    },
+    {
+      "date": "2025-04-21",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8075,
+      "aum_usd": 27225559.22,
+      "aum_ngn": 42199616791.0,
+      "daily_gl_usd": -418929.35,
+      "units": 9681225.91
+    },
+    {
+      "date": "2025-04-22",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8555,
+      "aum_usd": 27644740.58,
+      "aum_ngn": 42849347899.0,
+      "daily_gl_usd": 464698.84,
+      "units": 9708705.73
+    },
+    {
+      "date": "2025-04-23",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8726,
+      "aum_usd": 27889228.07,
+      "aum_ngn": 43228303508.5,
+      "daily_gl_usd": 166018.87,
+      "units": 9710547.21
+    },
+    {
+      "date": "2025-04-24",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9032,
+      "aum_usd": 28191660.66,
+      "aum_ngn": 43697074023.0,
+      "daily_gl_usd": 297142.74,
+      "units": 9717129.36
+    },
+    {
+      "date": "2025-04-25",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8657,
+      "aum_usd": 27846377.61,
+      "aum_ngn": 43161885295.5,
+      "daily_gl_usd": -364392.35,
+      "units": 9677063.47
+    },
+    {
+      "date": "2025-04-28",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8234,
+      "aum_usd": 27322220.99,
+      "aum_ngn": 42349442534.5,
+      "daily_gl_usd": -409339.78,
+      "units": 9699477.16
+    },
+    {
+      "date": "2025-04-29",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8706,
+      "aum_usd": 27843319.13,
+      "aum_ngn": 43157144651.5,
+      "daily_gl_usd": 457815.32,
+      "units": 9717012.7
+    },
+    {
+      "date": "2025-04-30",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8606,
+      "aum_usd": 27796486.53,
+      "aum_ngn": 43084554121.5,
+      "daily_gl_usd": -97170.13,
+      "units": 9714439.24
+    },
+    {
+      "date": "2025-05-01",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8712,
+      "aum_usd": 27892097.93,
+      "aum_ngn": 43232751791.5,
+      "daily_gl_usd": 102973.06,
+      "units": 9680837.47
+    },
+    {
+      "date": "2025-05-02",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8582,
+      "aum_usd": 27669769.65,
+      "aum_ngn": 42888142957.5,
+      "daily_gl_usd": -125850.89,
+      "units": 9678907.92
+    },
+    {
+      "date": "2025-05-05",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.919,
+      "aum_usd": 28252732.22,
+      "aum_ngn": 43791734941.0,
+      "daily_gl_usd": 588477.6,
+      "units": 9679352.34
+    },
+    {
+      "date": "2025-05-06",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8989,
+      "aum_usd": 28059474.5,
+      "aum_ngn": 43492185475.0,
+      "daily_gl_usd": -194554.98,
+      "units": 9699996.85
+    },
+    {
+      "date": "2025-05-07",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8717,
+      "aum_usd": 27855480.95,
+      "aum_ngn": 43175995472.5,
+      "daily_gl_usd": -263839.91,
+      "units": 9720614.52
+    },
+    {
+      "date": "2025-05-08",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8365,
+      "aum_usd": 27572523.09,
+      "aum_ngn": 42737410789.5,
+      "daily_gl_usd": -342165.63,
+      "units": 9756295.17
+    },
+    {
+      "date": "2025-05-09",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8447,
+      "aum_usd": 27753732.86,
+      "aum_ngn": 43018285933.0,
+      "daily_gl_usd": 80001.62,
+      "units": 9751917.34
+    },
+    {
+      "date": "2025-05-12",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8929,
+      "aum_usd": 28211321.66,
+      "aum_ngn": 43727548573.0,
+      "daily_gl_usd": 470042.42,
+      "units": 9749059.13
+    },
+    {
+      "date": "2025-05-13",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.9199,
+      "aum_usd": 28466277.74,
+      "aum_ngn": 44122730497.0,
+      "daily_gl_usd": 263224.6,
+      "units": 9726056.03
+    },
+    {
+      "date": "2025-05-14",
+      "product": "Equity Fund",
+      "slug": "equity",
+      "nav": 2.8687,
+      "aum_usd": 27901136.94,
+      "aum_ngn": 43246762257.0,
+      "daily_gl_usd": -497974.07,
+      "units": 9742426.31
+    },
+    {
+      "date": "2025-01-02",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0473,
+      "aum_usd": 43768258.66,
+      "aum_ngn": 67840800923.0,
+      "daily_gl_usd": -57722.02,
+      "units": 21464163.41
+    },
+    {
+      "date": "2025-01-03",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0319,
+      "aum_usd": 43613033.62,
+      "aum_ngn": 67600202111.0,
+      "daily_gl_usd": -330548.12,
+      "units": 21461026.68
+    },
+    {
+      "date": "2025-01-06",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0113,
+      "aum_usd": 43164562.97,
+      "aum_ngn": 66905072603.5,
+      "daily_gl_usd": -442097.15,
+      "units": 21497005.56
+    },
+    {
+      "date": "2025-01-07",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0087,
+      "aum_usd": 43181035.06,
+      "aum_ngn": 66930604343.0,
+      "daily_gl_usd": -55892.21,
+      "units": 21589044.26
+    },
+    {
+      "date": "2025-01-08",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0122,
+      "aum_usd": 43441474.86,
+      "aum_ngn": 67334286033.0,
+      "daily_gl_usd": 75561.65,
+      "units": 21581609.86
+    },
+    {
+      "date": "2025-01-09",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0206,
+      "aum_usd": 43607800.88,
+      "aum_ngn": 67592091364.0,
+      "daily_gl_usd": 181285.52,
+      "units": 21568392.07
+    },
+    {
+      "date": "2025-01-10",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0023,
+      "aum_usd": 43186391.45,
+      "aum_ngn": 66938906747.5,
+      "daily_gl_usd": -394701.57,
+      "units": 21590044.49
+    },
+    {
+      "date": "2025-01-13",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0004,
+      "aum_usd": 43188724.99,
+      "aum_ngn": 66942523734.5,
+      "daily_gl_usd": -41021.08,
+      "units": 21605862.0
+    },
+    {
+      "date": "2025-01-14",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0063,
+      "aum_usd": 43347840.93,
+      "aum_ngn": 67189153441.5,
+      "daily_gl_usd": 127474.59,
+      "units": 21592452.55
+    },
+    {
+      "date": "2025-01-15",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0128,
+      "aum_usd": 43461288.5,
+      "aum_ngn": 67364997175.0,
+      "daily_gl_usd": 140350.94,
+      "units": 21676131.8
+    },
+    {
+      "date": "2025-01-16",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9978,
+      "aum_usd": 43304576.1,
+      "aum_ngn": 67122092955.0,
+      "daily_gl_usd": -325141.98,
+      "units": 21760123.58
+    },
+    {
+      "date": "2025-01-17",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.995,
+      "aum_usd": 43411446.54,
+      "aum_ngn": 67287742137.0,
+      "daily_gl_usd": -60928.35,
+      "units": 21735463.85
+    },
+    {
+      "date": "2025-01-20",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0295,
+      "aum_usd": 44112123.88,
+      "aum_ngn": 68373792014.0,
+      "daily_gl_usd": 749873.5,
+      "units": 21750896.97
+    },
+    {
+      "date": "2025-01-21",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0496,
+      "aum_usd": 44580638.42,
+      "aum_ngn": 69099989551.0,
+      "daily_gl_usd": 437193.03,
+      "units": 21795164.14
+    },
+    {
+      "date": "2025-01-22",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0261,
+      "aum_usd": 44159182.07,
+      "aum_ngn": 68446732208.5,
+      "daily_gl_usd": -512186.36,
+      "units": 21809148.77
+    },
+    {
+      "date": "2025-01-23",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0193,
+      "aum_usd": 44039214.12,
+      "aum_ngn": 68260781886.0,
+      "daily_gl_usd": -148302.21,
+      "units": 21759345.72
+    },
+    {
+      "date": "2025-01-24",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9949,
+      "aum_usd": 43407718.78,
+      "aum_ngn": 67281964109.0,
+      "daily_gl_usd": -530928.04,
+      "units": 21772501.0
+    },
+    {
+      "date": "2025-01-27",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0037,
+      "aum_usd": 43625560.25,
+      "aum_ngn": 67619618387.5,
+      "daily_gl_usd": 191598.01,
+      "units": 21798221.65
+    },
+    {
+      "date": "2025-01-28",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0,
+      "aum_usd": 43596443.29,
+      "aum_ngn": 67574487099.5,
+      "daily_gl_usd": -80653.42,
+      "units": 21772128.43
+    },
+    {
+      "date": "2025-01-29",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9868,
+      "aum_usd": 43256864.77,
+      "aum_ngn": 67048140393.5,
+      "daily_gl_usd": -287392.1,
+      "units": 21756663.23
+    },
+    {
+      "date": "2025-01-30",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.973,
+      "aum_usd": 42925896.55,
+      "aum_ngn": 66535139652.5,
+      "daily_gl_usd": -300241.95,
+      "units": 21756520.74
+    },
+    {
+      "date": "2025-01-31",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9733,
+      "aum_usd": 42932142.38,
+      "aum_ngn": 66544820689.0,
+      "daily_gl_usd": 6526.96,
+      "units": 21726236.18
+    },
+    {
+      "date": "2025-02-03",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9707,
+      "aum_usd": 42815893.64,
+      "aum_ngn": 66364635142.0,
+      "daily_gl_usd": -56488.21,
+      "units": 21701888.89
+    },
+    {
+      "date": "2025-02-04",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9712,
+      "aum_usd": 42778763.37,
+      "aum_ngn": 66307083223.5,
+      "daily_gl_usd": 10850.94,
+      "units": 21732579.16
+    },
+    {
+      "date": "2025-02-05",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9742,
+      "aum_usd": 42904457.79,
+      "aum_ngn": 66501909574.5,
+      "daily_gl_usd": 65197.74,
+      "units": 21761794.31
+    },
+    {
+      "date": "2025-02-06",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.952,
+      "aum_usd": 42479022.49,
+      "aum_ngn": 65842484859.5,
+      "daily_gl_usd": -483111.83,
+      "units": 21754016.8
+    },
+    {
+      "date": "2025-02-07",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9564,
+      "aum_usd": 42559558.46,
+      "aum_ngn": 65967315613.0,
+      "daily_gl_usd": 95717.67,
+      "units": 21790614.12
+    },
+    {
+      "date": "2025-02-10",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9351,
+      "aum_usd": 42167017.38,
+      "aum_ngn": 65358876939.0,
+      "daily_gl_usd": -464140.08,
+      "units": 21806267.55
+    },
+    {
+      "date": "2025-02-11",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.952,
+      "aum_usd": 42565834.26,
+      "aum_ngn": 65977043103.0,
+      "daily_gl_usd": 368525.92,
+      "units": 21807200.39
+    },
+    {
+      "date": "2025-02-12",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9513,
+      "aum_usd": 42552390.12,
+      "aum_ngn": 65956204686.0,
+      "daily_gl_usd": -15265.04,
+      "units": 21835569.68
+    },
+    {
+      "date": "2025-02-13",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9553,
+      "aum_usd": 42695089.39,
+      "aum_ngn": 66177388554.5,
+      "daily_gl_usd": 87342.28,
+      "units": 21873766.09
+    },
+    {
+      "date": "2025-02-14",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9569,
+      "aum_usd": 42804772.86,
+      "aum_ngn": 66347397933.0,
+      "daily_gl_usd": 34998.03,
+      "units": 21889186.92
+    },
+    {
+      "date": "2025-02-17",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9468,
+      "aum_usd": 42613869.1,
+      "aum_ngn": 66051497105.0,
+      "daily_gl_usd": -221080.79,
+      "units": 21890481.1
+    },
+    {
+      "date": "2025-02-18",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9645,
+      "aum_usd": 43003850.13,
+      "aum_ngn": 66655967701.5,
+      "daily_gl_usd": 387461.52,
+      "units": 21890298.55
+    },
+    {
+      "date": "2025-02-19",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9628,
+      "aum_usd": 42966277.99,
+      "aum_ngn": 66597730884.5,
+      "daily_gl_usd": -37213.51,
+      "units": 21877536.36
+    },
+    {
+      "date": "2025-02-20",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9742,
+      "aum_usd": 43190632.27,
+      "aum_ngn": 66945480018.5,
+      "daily_gl_usd": 249403.91,
+      "units": 21848890.83
+    },
+    {
+      "date": "2025-02-21",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9874,
+      "aum_usd": 43422485.63,
+      "aum_ngn": 67304852726.5,
+      "daily_gl_usd": 288405.36,
+      "units": 21816686.72
+    },
+    {
+      "date": "2025-02-24",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9733,
+      "aum_usd": 43050867.91,
+      "aum_ngn": 66728845260.5,
+      "daily_gl_usd": -307615.28,
+      "units": 21834399.23
+    },
+    {
+      "date": "2025-02-25",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9757,
+      "aum_usd": 43138222.56,
+      "aum_ngn": 66864244968.0,
+      "daily_gl_usd": 52402.56,
+      "units": 21856126.96
+    },
+    {
+      "date": "2025-02-26",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.991,
+      "aum_usd": 43515548.78,
+      "aum_ngn": 67449100609.0,
+      "daily_gl_usd": 334398.74,
+      "units": 21846838.28
+    },
+    {
+      "date": "2025-02-27",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9978,
+      "aum_usd": 43645613.52,
+      "aum_ngn": 67650700956.0,
+      "daily_gl_usd": 148558.5,
+      "units": 21815823.76
+    },
+    {
+      "date": "2025-02-28",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.016,
+      "aum_usd": 43980700.69,
+      "aum_ngn": 68170086069.5,
+      "daily_gl_usd": 397047.99,
+      "units": 21852145.3
+    },
+    {
+      "date": "2025-03-03",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0242,
+      "aum_usd": 44233112.52,
+      "aum_ngn": 68561324406.0,
+      "daily_gl_usd": 179187.59,
+      "units": 21869097.25
+    },
+    {
+      "date": "2025-03-04",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0137,
+      "aum_usd": 44037801.14,
+      "aum_ngn": 68258591767.0,
+      "daily_gl_usd": -229625.52,
+      "units": 21863526.25
+    },
+    {
+      "date": "2025-03-05",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0214,
+      "aum_usd": 44194931.97,
+      "aum_ngn": 68502144553.5,
+      "daily_gl_usd": 168349.15,
+      "units": 21871432.8
+    },
+    {
+      "date": "2025-03-06",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0238,
+      "aum_usd": 44263405.7,
+      "aum_ngn": 68608278835.0,
+      "daily_gl_usd": 52491.44,
+      "units": 21820698.97
+    },
+    {
+      "date": "2025-03-07",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.027,
+      "aum_usd": 44230556.81,
+      "aum_ngn": 68557363055.5,
+      "daily_gl_usd": 69826.24,
+      "units": 21799230.57
+    },
+    {
+      "date": "2025-03-10",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0122,
+      "aum_usd": 43864411.75,
+      "aum_ngn": 67989838212.5,
+      "daily_gl_usd": -322628.61,
+      "units": 21801206.22
+    },
+    {
+      "date": "2025-03-11",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9867,
+      "aum_usd": 43312456.39,
+      "aum_ngn": 67134307404.5,
+      "daily_gl_usd": -555930.76,
+      "units": 21840386.04
+    },
+    {
+      "date": "2025-03-12",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9991,
+      "aum_usd": 43661115.73,
+      "aum_ngn": 67674729381.5,
+      "daily_gl_usd": 270820.79,
+      "units": 21846788.06
+    },
+    {
+      "date": "2025-03-13",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9858,
+      "aum_usd": 43383351.73,
+      "aum_ngn": 67244195181.5,
+      "daily_gl_usd": -290562.28,
+      "units": 21814220.23
+    },
+    {
+      "date": "2025-03-14",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9843,
+      "aum_usd": 43285957.21,
+      "aum_ngn": 67093233675.5,
+      "daily_gl_usd": -32721.33,
+      "units": 21717202.2
+    },
+    {
+      "date": "2025-03-17",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9874,
+      "aum_usd": 43160767.65,
+      "aum_ngn": 66899189857.5,
+      "daily_gl_usd": 67323.33,
+      "units": 21754748.29
+    },
+    {
+      "date": "2025-03-18",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9837,
+      "aum_usd": 43154894.18,
+      "aum_ngn": 66890085979.0,
+      "daily_gl_usd": -80492.57,
+      "units": 21741938.99
+    },
+    {
+      "date": "2025-03-19",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9868,
+      "aum_usd": 43196884.38,
+      "aum_ngn": 66955170789.0,
+      "daily_gl_usd": 67400.01,
+      "units": 21765883.13
+    },
+    {
+      "date": "2025-03-20",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0026,
+      "aum_usd": 43588357.55,
+      "aum_ngn": 67561954202.5,
+      "daily_gl_usd": 343900.95,
+      "units": 21775390.32
+    },
+    {
+      "date": "2025-03-21",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9935,
+      "aum_usd": 43409240.6,
+      "aum_ngn": 67284322930.0,
+      "daily_gl_usd": -198156.05,
+      "units": 21764012.02
+    },
+    {
+      "date": "2025-03-24",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9966,
+      "aum_usd": 43454026.41,
+      "aum_ngn": 67353740935.5,
+      "daily_gl_usd": 67468.44,
+      "units": 21840455.96
+    },
+    {
+      "date": "2025-03-25",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9927,
+      "aum_usd": 43521476.58,
+      "aum_ngn": 67458288699.0,
+      "daily_gl_usd": -85177.78,
+      "units": 21803216.81
+    },
+    {
+      "date": "2025-03-26",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9812,
+      "aum_usd": 43196533.15,
+      "aum_ngn": 66954626382.5,
+      "daily_gl_usd": -250736.99,
+      "units": 21720524.43
+    },
+    {
+      "date": "2025-03-27",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9864,
+      "aum_usd": 43145649.72,
+      "aum_ngn": 66875757066.0,
+      "daily_gl_usd": 112946.73,
+      "units": 21670075.28
+    },
+    {
+      "date": "2025-03-28",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9698,
+      "aum_usd": 42685714.29,
+      "aum_ngn": 66162857149.5,
+      "daily_gl_usd": -359723.25,
+      "units": 21593102.54
+    },
+    {
+      "date": "2025-03-31",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.955,
+      "aum_usd": 42214515.46,
+      "aum_ngn": 65432498963.0,
+      "daily_gl_usd": -319577.92,
+      "units": 21626287.44
+    },
+    {
+      "date": "2025-04-01",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9376,
+      "aum_usd": 41903094.55,
+      "aum_ngn": 64949796552.5,
+      "daily_gl_usd": -376297.4,
+      "units": 21559261.42
+    },
+    {
+      "date": "2025-04-02",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9406,
+      "aum_usd": 41837902.72,
+      "aum_ngn": 64848749216.0,
+      "daily_gl_usd": 64677.78,
+      "units": 21553174.33
+    },
+    {
+      "date": "2025-04-03",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9471,
+      "aum_usd": 41966185.73,
+      "aum_ngn": 65047587881.5,
+      "daily_gl_usd": 140095.63,
+      "units": 21593718.42
+    },
+    {
+      "date": "2025-04-04",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9476,
+      "aum_usd": 42055926.0,
+      "aum_ngn": 65186685300.0,
+      "daily_gl_usd": 10796.86,
+      "units": 21546308.95
+    },
+    {
+      "date": "2025-04-07",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9465,
+      "aum_usd": 41939890.37,
+      "aum_ngn": 65006830073.5,
+      "daily_gl_usd": -23700.94,
+      "units": 21576484.96
+    },
+    {
+      "date": "2025-04-08",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9391,
+      "aum_usd": 41838961.99,
+      "aum_ngn": 64850391084.5,
+      "daily_gl_usd": -159665.99,
+      "units": 21523084.83
+    },
+    {
+      "date": "2025-04-09",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9546,
+      "aum_usd": 42069021.62,
+      "aum_ngn": 65206983511.0,
+      "daily_gl_usd": 333607.81,
+      "units": 21513819.25
+    },
+    {
+      "date": "2025-04-10",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9496,
+      "aum_usd": 41943342.01,
+      "aum_ngn": 65012180115.5,
+      "daily_gl_usd": -107569.1,
+      "units": 21523111.59
+    },
+    {
+      "date": "2025-04-11",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9642,
+      "aum_usd": 42275695.79,
+      "aum_ngn": 65527328474.5,
+      "daily_gl_usd": 314237.43,
+      "units": 21543068.67
+    },
+    {
+      "date": "2025-04-14",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9602,
+      "aum_usd": 42228723.21,
+      "aum_ngn": 65454520975.5,
+      "daily_gl_usd": -86172.27,
+      "units": 21581076.39
+    },
+    {
+      "date": "2025-04-15",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9902,
+      "aum_usd": 42950658.23,
+      "aum_ngn": 66573520256.5,
+      "daily_gl_usd": 647432.29,
+      "units": 21649608.66
+    },
+    {
+      "date": "2025-04-16",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0002,
+      "aum_usd": 43303547.25,
+      "aum_ngn": 67120498237.5,
+      "daily_gl_usd": 216496.09,
+      "units": 21609674.64
+    },
+    {
+      "date": "2025-04-17",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0533,
+      "aum_usd": 44371144.94,
+      "aum_ngn": 68775274657.0,
+      "daily_gl_usd": 1147473.72,
+      "units": 21566513.33
+    },
+    {
+      "date": "2025-04-18",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0486,
+      "aum_usd": 44181159.21,
+      "aum_ngn": 68480796775.5,
+      "daily_gl_usd": -101362.61,
+      "units": 21544951.6
+    },
+    {
+      "date": "2025-04-21",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0725,
+      "aum_usd": 44651912.18,
+      "aum_ngn": 69210463879.0,
+      "daily_gl_usd": 514924.34,
+      "units": 21571677.68
+    },
+    {
+      "date": "2025-04-22",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0524,
+      "aum_usd": 44273711.27,
+      "aum_ngn": 68624252468.5,
+      "daily_gl_usd": -433590.72,
+      "units": 21591850.96
+    },
+    {
+      "date": "2025-04-23",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0609,
+      "aum_usd": 44498645.65,
+      "aum_ngn": 68972900757.5,
+      "daily_gl_usd": 183530.73,
+      "units": 21586734.43
+    },
+    {
+      "date": "2025-04-24",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0439,
+      "aum_usd": 44121126.49,
+      "aum_ngn": 68387746059.5,
+      "daily_gl_usd": -366974.49,
+      "units": 21564066.91
+    },
+    {
+      "date": "2025-04-25",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0383,
+      "aum_usd": 43954037.59,
+      "aum_ngn": 68128758264.5,
+      "daily_gl_usd": -120758.77,
+      "units": 21573672.91
+    },
+    {
+      "date": "2025-04-28",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0315,
+      "aum_usd": 43826916.51,
+      "aum_ngn": 67931720590.5,
+      "daily_gl_usd": -146700.98,
+      "units": 21614025.18
+    },
+    {
+      "date": "2025-04-29",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0186,
+      "aum_usd": 43630071.24,
+      "aum_ngn": 67626610422.0,
+      "daily_gl_usd": -278820.92,
+      "units": 21547826.32
+    },
+    {
+      "date": "2025-04-30",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0088,
+      "aum_usd": 43285273.5,
+      "aum_ngn": 67092173925.0,
+      "daily_gl_usd": -211168.7,
+      "units": 21614576.77
+    },
+    {
+      "date": "2025-05-01",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0013,
+      "aum_usd": 43257252.49,
+      "aum_ngn": 67048741359.5,
+      "daily_gl_usd": -162109.33,
+      "units": 21724413.79
+    },
+    {
+      "date": "2025-05-02",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 2.0088,
+      "aum_usd": 43640002.42,
+      "aum_ngn": 67642003751.0,
+      "daily_gl_usd": 162933.1,
+      "units": 21682510.61
+    },
+    {
+      "date": "2025-05-05",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9977,
+      "aum_usd": 43315151.44,
+      "aum_ngn": 67138484732.0,
+      "daily_gl_usd": -240675.87,
+      "units": 21701737.46
+    },
+    {
+      "date": "2025-05-06",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9818,
+      "aum_usd": 43008503.3,
+      "aum_ngn": 66663180115.0,
+      "daily_gl_usd": -345057.63,
+      "units": 21813483.12
+    },
+    {
+      "date": "2025-05-07",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9686,
+      "aum_usd": 42942022.87,
+      "aum_ngn": 66560135448.5,
+      "daily_gl_usd": -287937.98,
+      "units": 21851916.01
+    },
+    {
+      "date": "2025-05-08",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9893,
+      "aum_usd": 43470016.52,
+      "aum_ngn": 67378525606.0,
+      "daily_gl_usd": 452334.66,
+      "units": 21855884.3
+    },
+    {
+      "date": "2025-05-09",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.976,
+      "aum_usd": 43187227.38,
+      "aum_ngn": 66940202439.0,
+      "daily_gl_usd": -290683.26,
+      "units": 21852690.44
+    },
+    {
+      "date": "2025-05-12",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9816,
+      "aum_usd": 43303291.38,
+      "aum_ngn": 67120101639.0,
+      "daily_gl_usd": 122375.07,
+      "units": 21899706.6
+    },
+    {
+      "date": "2025-05-13",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.983,
+      "aum_usd": 43427118.18,
+      "aum_ngn": 67312033179.0,
+      "daily_gl_usd": 30659.59,
+      "units": 21847137.56
+    },
+    {
+      "date": "2025-05-14",
+      "product": "Balanced Fund",
+      "slug": "balanced",
+      "nav": 1.9842,
+      "aum_usd": 43349090.35,
+      "aum_ngn": 67191090042.5,
+      "daily_gl_usd": 26216.57,
+      "units": 21826454.52
+    },
+    {
+      "date": "2025-01-02",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1836,
+      "aum_usd": 16435414.57,
+      "aum_ngn": 25474892583.5,
+      "daily_gl_usd": 49989.43,
+      "units": 13878418.05
+    },
+    {
+      "date": "2025-01-03",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1832,
+      "aum_usd": 16420944.23,
+      "aum_ngn": 25452463556.5,
+      "daily_gl_usd": -5551.37,
+      "units": 13870585.89
+    },
+    {
+      "date": "2025-01-06",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1882,
+      "aum_usd": 16481030.16,
+      "aum_ngn": 25545596748.0,
+      "daily_gl_usd": 69352.93,
+      "units": 13869751.18
+    },
+    {
+      "date": "2025-01-07",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1885,
+      "aum_usd": 16484199.28,
+      "aum_ngn": 25550508884.0,
+      "daily_gl_usd": 4160.93,
+      "units": 13891551.97
+    },
+    {
+      "date": "2025-01-08",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1844,
+      "aum_usd": 16453154.15,
+      "aum_ngn": 25502388932.5,
+      "daily_gl_usd": -56955.36,
+      "units": 13886048.44
+    },
+    {
+      "date": "2025-01-09",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1938,
+      "aum_usd": 16577164.63,
+      "aum_ngn": 25694605176.5,
+      "daily_gl_usd": 130528.86,
+      "units": 13939466.75
+    },
+    {
+      "date": "2025-01-10",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1974,
+      "aum_usd": 16691117.49,
+      "aum_ngn": 25871232109.5,
+      "daily_gl_usd": 50182.08,
+      "units": 13928908.01
+    },
+    {
+      "date": "2025-01-13",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.2026,
+      "aum_usd": 16750904.77,
+      "aum_ngn": 25963902393.5,
+      "daily_gl_usd": 72430.32,
+      "units": 13969892.31
+    },
+    {
+      "date": "2025-01-14",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1971,
+      "aum_usd": 16723358.08,
+      "aum_ngn": 25921205024.0,
+      "daily_gl_usd": -76834.41,
+      "units": 13975933.13
+    },
+    {
+      "date": "2025-01-15",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1944,
+      "aum_usd": 16692854.53,
+      "aum_ngn": 25873924521.5,
+      "daily_gl_usd": -37735.02,
+      "units": 13980278.76
+    },
+    {
+      "date": "2025-01-16",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1997,
+      "aum_usd": 16772140.43,
+      "aum_ngn": 25996817666.5,
+      "daily_gl_usd": 74095.48,
+      "units": 13918377.49
+    },
+    {
+      "date": "2025-01-17",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.2001,
+      "aum_usd": 16703444.82,
+      "aum_ngn": 25890339471.0,
+      "daily_gl_usd": 5567.35,
+      "units": 13959157.63
+    },
+    {
+      "date": "2025-01-20",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1942,
+      "aum_usd": 16670026.04,
+      "aum_ngn": 25838540362.0,
+      "daily_gl_usd": -82359.03,
+      "units": 14006849.18
+    },
+    {
+      "date": "2025-01-21",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.187,
+      "aum_usd": 16626129.97,
+      "aum_ngn": 25770501453.5,
+      "daily_gl_usd": -100849.31,
+      "units": 14009470.2
+    },
+    {
+      "date": "2025-01-22",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1891,
+      "aum_usd": 16658661.02,
+      "aum_ngn": 25820924581.0,
+      "daily_gl_usd": 29419.89,
+      "units": 13998082.73
+    },
+    {
+      "date": "2025-01-23",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1902,
+      "aum_usd": 16660518.07,
+      "aum_ngn": 25823803008.5,
+      "daily_gl_usd": 15397.89,
+      "units": 13975605.22
+    },
+    {
+      "date": "2025-01-24",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1943,
+      "aum_usd": 16691065.32,
+      "aum_ngn": 25871151246.0,
+      "daily_gl_usd": 57299.98,
+      "units": 13967835.0
+    },
+    {
+      "date": "2025-01-27",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1957,
+      "aum_usd": 16701340.31,
+      "aum_ngn": 25887077480.5,
+      "daily_gl_usd": 19554.97,
+      "units": 13952844.42
+    },
+    {
+      "date": "2025-01-28",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1944,
+      "aum_usd": 16665277.37,
+      "aum_ngn": 25831179923.5,
+      "daily_gl_usd": -18138.7,
+      "units": 13993820.35
+    },
+    {
+      "date": "2025-01-29",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1987,
+      "aum_usd": 16774392.45,
+      "aum_ngn": 26000308297.5,
+      "daily_gl_usd": 60173.43,
+      "units": 13999194.0
+    },
+    {
+      "date": "2025-01-30",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.2015,
+      "aum_usd": 16820031.59,
+      "aum_ngn": 26071048964.5,
+      "daily_gl_usd": 39197.74,
+      "units": 14032784.17
+    },
+    {
+      "date": "2025-01-31",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1991,
+      "aum_usd": 16826711.5,
+      "aum_ngn": 26081402825.0,
+      "daily_gl_usd": -33678.68,
+      "units": 14067794.37
+    },
+    {
+      "date": "2025-02-03",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1955,
+      "aum_usd": 16818048.17,
+      "aum_ngn": 26067974663.5,
+      "daily_gl_usd": -50644.06,
+      "units": 14065062.61
+    },
+    {
+      "date": "2025-02-04",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1947,
+      "aum_usd": 16803530.31,
+      "aum_ngn": 26045471980.5,
+      "daily_gl_usd": -11252.05,
+      "units": 14087059.48
+    },
+    {
+      "date": "2025-02-05",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1934,
+      "aum_usd": 16811496.78,
+      "aum_ngn": 26057820009.0,
+      "daily_gl_usd": -18313.18,
+      "units": 14057978.04
+    },
+    {
+      "date": "2025-02-06",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1942,
+      "aum_usd": 16788037.38,
+      "aum_ngn": 26021457939.0,
+      "daily_gl_usd": 11246.38,
+      "units": 14111944.28
+    },
+    {
+      "date": "2025-02-07",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.2001,
+      "aum_usd": 16935744.33,
+      "aum_ngn": 26250403711.5,
+      "daily_gl_usd": 83260.47,
+      "units": 14130219.87
+    },
+    {
+      "date": "2025-02-10",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1985,
+      "aum_usd": 16935068.52,
+      "aum_ngn": 26249356206.0,
+      "daily_gl_usd": -22608.35,
+      "units": 14086281.42
+    },
+    {
+      "date": "2025-02-11",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1947,
+      "aum_usd": 16828880.41,
+      "aum_ngn": 26084764635.5,
+      "daily_gl_usd": -53527.87,
+      "units": 14119208.41
+    },
+    {
+      "date": "2025-02-12",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1992,
+      "aum_usd": 16931754.73,
+      "aum_ngn": 26244219831.5,
+      "daily_gl_usd": 63536.44,
+      "units": 14053165.54
+    },
+    {
+      "date": "2025-02-13",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1984,
+      "aum_usd": 16841313.58,
+      "aum_ngn": 26104036049.0,
+      "daily_gl_usd": -11242.53,
+      "units": 14059013.36
+    },
+    {
+      "date": "2025-02-14",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1938,
+      "aum_usd": 16783650.15,
+      "aum_ngn": 26014657732.5,
+      "daily_gl_usd": -64671.46,
+      "units": 14064096.32
+    },
+    {
+      "date": "2025-02-17",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.199,
+      "aum_usd": 16862851.49,
+      "aum_ngn": 26137419809.5,
+      "daily_gl_usd": 73133.3,
+      "units": 14027897.51
+    },
+    {
+      "date": "2025-02-18",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1951,
+      "aum_usd": 16764740.31,
+      "aum_ngn": 25985347480.5,
+      "daily_gl_usd": -54708.8,
+      "units": 14046066.5
+    },
+    {
+      "date": "2025-02-19",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1897,
+      "aum_usd": 16710605.32,
+      "aum_ngn": 25901438246.0,
+      "daily_gl_usd": -75848.76,
+      "units": 14063709.18
+    },
+    {
+      "date": "2025-02-20",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1855,
+      "aum_usd": 16672527.24,
+      "aum_ngn": 25842417222.0,
+      "daily_gl_usd": -59067.58,
+      "units": 14091320.64
+    },
+    {
+      "date": "2025-02-21",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1879,
+      "aum_usd": 16739079.79,
+      "aum_ngn": 25945573674.5,
+      "daily_gl_usd": 33819.17,
+      "units": 14123131.24
+    },
+    {
+      "date": "2025-02-24",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1913,
+      "aum_usd": 16824886.24,
+      "aum_ngn": 26078573672.0,
+      "daily_gl_usd": 48018.65,
+      "units": 14123842.0
+    },
+    {
+      "date": "2025-02-25",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1897,
+      "aum_usd": 16803134.82,
+      "aum_ngn": 26044858971.0,
+      "daily_gl_usd": -22598.15,
+      "units": 14091192.53
+    },
+    {
+      "date": "2025-02-26",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.194,
+      "aum_usd": 16824883.88,
+      "aum_ngn": 26078570014.0,
+      "daily_gl_usd": 60592.13,
+      "units": 14052595.61
+    },
+    {
+      "date": "2025-02-27",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1964,
+      "aum_usd": 16812525.39,
+      "aum_ngn": 26059414354.5,
+      "daily_gl_usd": 33726.23,
+      "units": 14036969.66
+    },
+    {
+      "date": "2025-02-28",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1943,
+      "aum_usd": 16764352.86,
+      "aum_ngn": 25984746933.0,
+      "daily_gl_usd": -29477.64,
+      "units": 14083433.55
+    },
+    {
+      "date": "2025-03-03",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1949,
+      "aum_usd": 16828294.75,
+      "aum_ngn": 26083856862.5,
+      "daily_gl_usd": 8450.06,
+      "units": 14032011.86
+    },
+    {
+      "date": "2025-03-04",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1964,
+      "aum_usd": 16787898.99,
+      "aum_ngn": 26021243434.5,
+      "daily_gl_usd": 21048.02,
+      "units": 14039987.77
+    },
+    {
+      "date": "2025-03-05",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1911,
+      "aum_usd": 16723029.44,
+      "aum_ngn": 25920695632.0,
+      "daily_gl_usd": -74411.94,
+      "units": 13999176.9
+    },
+    {
+      "date": "2025-03-06",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1972,
+      "aum_usd": 16759814.59,
+      "aum_ngn": 25977712614.5,
+      "daily_gl_usd": 85394.98,
+      "units": 14004026.1
+    },
+    {
+      "date": "2025-03-07",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1959,
+      "aum_usd": 16747414.82,
+      "aum_ngn": 25958492971.0,
+      "daily_gl_usd": -18205.23,
+      "units": 14014767.28
+    },
+    {
+      "date": "2025-03-10",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1912,
+      "aum_usd": 16694390.78,
+      "aum_ngn": 25876305709.0,
+      "daily_gl_usd": -65869.41,
+      "units": 13977991.21
+    },
+    {
+      "date": "2025-03-11",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1862,
+      "aum_usd": 16580693.17,
+      "aum_ngn": 25700074413.5,
+      "daily_gl_usd": -69889.96,
+      "units": 13998491.41
+    },
+    {
+      "date": "2025-03-12",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1873,
+      "aum_usd": 16620408.85,
+      "aum_ngn": 25761633717.5,
+      "daily_gl_usd": 15398.34,
+      "units": 13999191.71
+    },
+    {
+      "date": "2025-03-13",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1883,
+      "aum_usd": 16635239.51,
+      "aum_ngn": 25784621240.5,
+      "daily_gl_usd": 13999.19,
+      "units": 13982432.44
+    },
+    {
+      "date": "2025-03-14",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1871,
+      "aum_usd": 16598545.55,
+      "aum_ngn": 25727745602.5,
+      "daily_gl_usd": -16778.92,
+      "units": 13999128.37
+    },
+    {
+      "date": "2025-03-17",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1828,
+      "aum_usd": 16558169.03,
+      "aum_ngn": 25665161996.5,
+      "daily_gl_usd": -60196.25,
+      "units": 13997689.89
+    },
+    {
+      "date": "2025-03-18",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1835,
+      "aum_usd": 16566265.99,
+      "aum_ngn": 25677712284.5,
+      "daily_gl_usd": 9798.38,
+      "units": 13986806.1
+    },
+    {
+      "date": "2025-03-19",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.19,
+      "aum_usd": 16644299.26,
+      "aum_ngn": 25798663853.0,
+      "daily_gl_usd": 90914.24,
+      "units": 14019344.41
+    },
+    {
+      "date": "2025-03-20",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1882,
+      "aum_usd": 16657785.02,
+      "aum_ngn": 25819566781.0,
+      "daily_gl_usd": -25234.82,
+      "units": 14010731.58
+    },
+    {
+      "date": "2025-03-21",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1901,
+      "aum_usd": 16674171.66,
+      "aum_ngn": 25844966073.0,
+      "daily_gl_usd": 26620.39,
+      "units": 14008225.84
+    },
+    {
+      "date": "2025-03-24",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1876,
+      "aum_usd": 16636169.0,
+      "aum_ngn": 25786061950.0,
+      "daily_gl_usd": -35020.56,
+      "units": 14019012.49
+    },
+    {
+      "date": "2025-03-25",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1878,
+      "aum_usd": 16651783.04,
+      "aum_ngn": 25810263712.0,
+      "daily_gl_usd": 2803.8,
+      "units": 14028470.87
+    },
+    {
+      "date": "2025-03-26",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1906,
+      "aum_usd": 16702297.42,
+      "aum_ngn": 25888561001.0,
+      "daily_gl_usd": 39279.72,
+      "units": 13977236.06
+    },
+    {
+      "date": "2025-03-27",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1899,
+      "aum_usd": 16631513.19,
+      "aum_ngn": 25778845444.5,
+      "daily_gl_usd": -9784.07,
+      "units": 13968100.42
+    },
+    {
+      "date": "2025-03-28",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.187,
+      "aum_usd": 16580135.2,
+      "aum_ngn": 25699209560.0,
+      "daily_gl_usd": -40507.49,
+      "units": 13982897.19
+    },
+    {
+      "date": "2025-03-31",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1828,
+      "aum_usd": 16538970.79,
+      "aum_ngn": 25635404724.5,
+      "daily_gl_usd": -58728.17,
+      "units": 13967618.01
+    },
+    {
+      "date": "2025-04-01",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1806,
+      "aum_usd": 16490169.82,
+      "aum_ngn": 25559763221.0,
+      "daily_gl_usd": -30728.76,
+      "units": 13982909.05
+    },
+    {
+      "date": "2025-04-02",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1821,
+      "aum_usd": 16529196.79,
+      "aum_ngn": 25620255024.5,
+      "daily_gl_usd": 20974.36,
+      "units": 13973104.23
+    },
+    {
+      "date": "2025-04-03",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1792,
+      "aum_usd": 16477084.51,
+      "aum_ngn": 25539480990.5,
+      "daily_gl_usd": -40522.0,
+      "units": 13999974.94
+    },
+    {
+      "date": "2025-04-04",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1797,
+      "aum_usd": 16515770.44,
+      "aum_ngn": 25599444182.0,
+      "daily_gl_usd": 6999.99,
+      "units": 14041931.34
+    },
+    {
+      "date": "2025-04-07",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.17,
+      "aum_usd": 16429059.67,
+      "aum_ngn": 25465042488.5,
+      "daily_gl_usd": -136206.73,
+      "units": 14007651.21
+    },
+    {
+      "date": "2025-04-08",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1675,
+      "aum_usd": 16353932.79,
+      "aum_ngn": 25348595824.5,
+      "daily_gl_usd": -35019.13,
+      "units": 14087527.5
+    },
+    {
+      "date": "2025-04-09",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1661,
+      "aum_usd": 16427465.81,
+      "aum_ngn": 25462572005.5,
+      "daily_gl_usd": -19722.54,
+      "units": 14074241.24
+    },
+    {
+      "date": "2025-04-10",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1614,
+      "aum_usd": 16345823.78,
+      "aum_ngn": 25336026859.0,
+      "daily_gl_usd": -66148.93,
+      "units": 14062630.97
+    },
+    {
+      "date": "2025-04-11",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1615,
+      "aum_usd": 16333745.87,
+      "aum_ngn": 25317306098.5,
+      "daily_gl_usd": 1406.26,
+      "units": 14059341.48
+    },
+    {
+      "date": "2025-04-14",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1585,
+      "aum_usd": 16287747.11,
+      "aum_ngn": 25246008020.5,
+      "daily_gl_usd": -42178.02,
+      "units": 14044539.99
+    },
+    {
+      "date": "2025-04-15",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.161,
+      "aum_usd": 16305710.93,
+      "aum_ngn": 25273851941.5,
+      "daily_gl_usd": 35111.35,
+      "units": 14037092.08
+    },
+    {
+      "date": "2025-04-16",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1626,
+      "aum_usd": 16319523.25,
+      "aum_ngn": 25295261037.5,
+      "daily_gl_usd": 22459.35,
+      "units": 14006128.4
+    },
+    {
+      "date": "2025-04-17",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1598,
+      "aum_usd": 16244307.72,
+      "aum_ngn": 25178676966.0,
+      "daily_gl_usd": -39217.16,
+      "units": 14043631.75
+    },
+    {
+      "date": "2025-04-18",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1562,
+      "aum_usd": 16237247.03,
+      "aum_ngn": 25167732896.5,
+      "daily_gl_usd": -50557.07,
+      "units": 14020140.92
+    },
+    {
+      "date": "2025-04-21",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1554,
+      "aum_usd": 16198870.81,
+      "aum_ngn": 25108249755.5,
+      "daily_gl_usd": -11216.11,
+      "units": 13985291.44
+    },
+    {
+      "date": "2025-04-22",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1581,
+      "aum_usd": 16196366.02,
+      "aum_ngn": 25104367331.0,
+      "daily_gl_usd": 37760.29,
+      "units": 13957443.85
+    },
+    {
+      "date": "2025-04-23",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1624,
+      "aum_usd": 16224132.73,
+      "aum_ngn": 25147405731.5,
+      "daily_gl_usd": 60017.01,
+      "units": 13940071.24
+    },
+    {
+      "date": "2025-04-24",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1612,
+      "aum_usd": 16187210.73,
+      "aum_ngn": 25090176631.5,
+      "daily_gl_usd": -16728.09,
+      "units": 13973671.03
+    },
+    {
+      "date": "2025-04-25",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1564,
+      "aum_usd": 16159153.18,
+      "aum_ngn": 25046687429.0,
+      "daily_gl_usd": -67073.62,
+      "units": 13957506.74
+    },
+    {
+      "date": "2025-04-28",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.159,
+      "aum_usd": 16176750.31,
+      "aum_ngn": 25073962980.5,
+      "daily_gl_usd": 36289.52,
+      "units": 13975615.58
+    },
+    {
+      "date": "2025-04-29",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1591,
+      "aum_usd": 16199136.02,
+      "aum_ngn": 25108660831.0,
+      "daily_gl_usd": 1397.56,
+      "units": 13963835.55
+    },
+    {
+      "date": "2025-04-30",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1622,
+      "aum_usd": 16228769.68,
+      "aum_ngn": 25154593004.0,
+      "daily_gl_usd": 43287.89,
+      "units": 13995091.74
+    },
+    {
+      "date": "2025-05-01",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1666,
+      "aum_usd": 16326674.03,
+      "aum_ngn": 25306344746.5,
+      "daily_gl_usd": 61578.4,
+      "units": 13994553.85
+    },
+    {
+      "date": "2025-05-02",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1724,
+      "aum_usd": 16407214.93,
+      "aum_ngn": 25431183141.5,
+      "daily_gl_usd": 81168.41,
+      "units": 13972878.8
+    },
+    {
+      "date": "2025-05-05",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1723,
+      "aum_usd": 16380405.82,
+      "aum_ngn": 25389629021.0,
+      "daily_gl_usd": -1397.29,
+      "units": 14030568.03
+    },
+    {
+      "date": "2025-05-06",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1661,
+      "aum_usd": 16361045.38,
+      "aum_ngn": 25359620339.0,
+      "daily_gl_usd": -86989.52,
+      "units": 14041968.26
+    },
+    {
+      "date": "2025-05-07",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1662,
+      "aum_usd": 16375743.38,
+      "aum_ngn": 25382402239.0,
+      "daily_gl_usd": 1404.2,
+      "units": 14022049.43
+    },
+    {
+      "date": "2025-05-08",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1731,
+      "aum_usd": 16449266.18,
+      "aum_ngn": 25496362579.0,
+      "daily_gl_usd": 96752.14,
+      "units": 14075317.42
+    },
+    {
+      "date": "2025-05-09",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1791,
+      "aum_usd": 16596206.77,
+      "aum_ngn": 25724120493.5,
+      "daily_gl_usd": 84451.9,
+      "units": 14137699.6
+    },
+    {
+      "date": "2025-05-12",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1829,
+      "aum_usd": 16723484.86,
+      "aum_ngn": 25921401533.0,
+      "daily_gl_usd": 53723.26,
+      "units": 14108411.08
+    },
+    {
+      "date": "2025-05-13",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1923,
+      "aum_usd": 16821458.53,
+      "aum_ngn": 26073260721.5,
+      "daily_gl_usd": 132619.06,
+      "units": 14104779.45
+    },
+    {
+      "date": "2025-05-14",
+      "product": "Dollar Fund",
+      "slug": "dollar",
+      "nav": 1.1936,
+      "aum_usd": 16835464.75,
+      "aum_ngn": 26094970362.5,
+      "daily_gl_usd": 18336.21,
+      "units": 14085068.75
+    }
+  ]
+}
